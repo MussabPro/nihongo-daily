@@ -1,58 +1,51 @@
 {
-  "date": "2026-11-28",
-  "gregorian": "November 28, 2026",
-  "japanese_date": "2026年11月28日",
-  "weekday": "土曜日",
-  "weekday_reading": "どようび",
-  "weekday_en": "Saturday",
-  "era_date": "令和8年11月28日",
-  "era_traditional": "令和八年 十一月二十八日",
+  "date": "2026-11-29",
+  "gregorian": "November 29, 2026",
+  "japanese_date": "2026年11月29日",
+  "weekday": "日曜日",
+  "weekday_reading": "にちようび",
+  "weekday_en": "Sunday",
+  "era_date": "令和8年11月29日",
+  "era_traditional": "令和八年 十一月二十九日",
   "wafuu_month": {
     "kanji": "霜月",
     "romaji": "Shimotsuki",
     "meaning": "Month of Frost"
   },
   "selected_kanji": {
-    "id": 9,
-    "kanji": "車",
-    "reading_raw": "くるま (Kuruma)",
-    "hiragana": "くるま",
-    "katakana": "クルマ",
-    "romaji": "Kuruma",
-    "meaning": "Car",
+    "id": 13,
+    "kanji": "金",
+    "reading_raw": "きん (Kin)",
+    "hiragana": "きん",
+    "katakana": "キン",
+    "romaji": "Kin",
+    "meaning": "Gold / Money",
     "jlpt": "N5",
     "examples": [
       {
-        "kanji_form": "車",
-        "reading": "くるま",
-        "katakana": "クルマ",
-        "romaji": "Kuruma",
-        "meaning": "Car"
+        "kanji_form": "金よう日",
+        "reading": "きんようび",
+        "katakana": "キンヨウビ",
+        "romaji": "Kinyoubi",
+        "meaning": "Friday"
       },
       {
-        "kanji_form": "でん車",
-        "reading": "でんしゃ",
-        "katakana": "デンシャ",
-        "romaji": "Densha",
-        "meaning": "Train"
-      },
-      {
-        "kanji_form": "じてん車",
-        "reading": "じてんしゃ",
-        "katakana": "ジテンシャ",
-        "romaji": "Jidensha",
-        "meaning": "Bicycle"
+        "kanji_form": "お金",
+        "reading": "おかね",
+        "katakana": "オカネ",
+        "romaji": "Okane",
+        "meaning": "Money"
       }
     ],
     "featured_word": {
-      "kanji_form": "車",
-      "reading": "くるま",
-      "katakana": "クルマ",
-      "romaji": "Kuruma",
-      "meaning": "Car"
+      "kanji_form": "金よう日",
+      "reading": "きんようび",
+      "katakana": "キンヨウビ",
+      "romaji": "Kinyoubi",
+      "meaning": "Friday"
     },
-    "cycle_day": 53,
+    "cycle_day": 54,
     "cycle_total": 93
   },
-  "updated_at": "2026-11-28T04:38:35.749062+05:00"
+  "updated_at": "2026-11-29T03:12:33.984689+05:00"
 }
