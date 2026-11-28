@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | November 28, 2026 (`2026-11-28`) |
-| **Japanese Date** | 2026年11月28日 |
-| **Reiwa Era** | 令和8年11月28日 (令和八年 十一月二十八日) |
-| **Weekday** | 土曜日（どようび · Saturday） |
+| **Gregorian Date** | November 29, 2026 (`2026-11-29`) |
+| **Japanese Date** | 2026年11月29日 |
+| **Reiwa Era** | 令和8年11月29日 (令和八年 十一月二十九日) |
+| **Weekday** | 日曜日（にちようび · Sunday） |
 | **Traditional Month** | 霜月（Shimotsuki — Month of Frost） |
 
 ---
@@ -46,27 +46,26 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 車 — Car
+### 金 — Gold / Money
 
-- **JLPT Level:** `N5` (Cycle Day 53 of 93)
-- **Reading:** `くるま (Kuruma)`
-- **Hiragana:** `くるま`
-- **Katakana:** `クルマ`
-- **Romaji:** *Kuruma*
+- **JLPT Level:** `N5` (Cycle Day 54 of 93)
+- **Reading:** `きん (Kin)`
+- **Hiragana:** `きん`
+- **Katakana:** `キン`
+- **Romaji:** *Kin*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **車** (`くるま` / *Kuruma*): Car
-- **でん車** (`でんしゃ` / *Densha*): Train
-- **じてん車** (`じてんしゃ` / *Jidensha*): Bicycle
+- **金よう日** (`きんようび` / *Kinyoubi*): Friday
+- **お金** (`おかね` / *Okane*): Money
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `15`
-- **Unique Kanji Studied:** `15`
+- **Total Days Recorded:** `16`
+- **Unique Kanji Studied:** `16`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-11-28 04:38:36 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-11-29 03:12:35 PKT`)
 
 ---
 
