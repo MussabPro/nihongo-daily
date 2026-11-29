@@ -1,51 +1,51 @@
 {
-  "date": "2026-11-29",
-  "gregorian": "November 29, 2026",
-  "japanese_date": "2026年11月29日",
-  "weekday": "日曜日",
-  "weekday_reading": "にちようび",
-  "weekday_en": "Sunday",
-  "era_date": "令和8年11月29日",
-  "era_traditional": "令和八年 十一月二十九日",
+  "date": "2026-11-30",
+  "gregorian": "November 30, 2026",
+  "japanese_date": "2026年11月30日",
+  "weekday": "月曜日",
+  "weekday_reading": "げつようび",
+  "weekday_en": "Monday",
+  "era_date": "令和8年11月30日",
+  "era_traditional": "令和八年 十一月三十日",
   "wafuu_month": {
     "kanji": "霜月",
     "romaji": "Shimotsuki",
     "meaning": "Month of Frost"
   },
   "selected_kanji": {
-    "id": 13,
-    "kanji": "金",
-    "reading_raw": "きん (Kin)",
-    "hiragana": "きん",
-    "katakana": "キン",
-    "romaji": "Kin",
-    "meaning": "Gold / Money",
+    "id": 48,
+    "kanji": "森",
+    "reading_raw": "もり (Mori)",
+    "hiragana": "もり",
+    "katakana": "モリ",
+    "romaji": "Mori",
+    "meaning": "Forest",
     "jlpt": "N5",
     "examples": [
       {
-        "kanji_form": "金よう日",
-        "reading": "きんようび",
-        "katakana": "キンヨウビ",
-        "romaji": "Kinyoubi",
-        "meaning": "Friday"
+        "kanji_form": "森",
+        "reading": "もり",
+        "katakana": "モリ",
+        "romaji": "Mori",
+        "meaning": "Forest"
       },
       {
-        "kanji_form": "お金",
-        "reading": "おかね",
-        "katakana": "オカネ",
-        "romaji": "Okane",
-        "meaning": "Money"
+        "kanji_form": "しん林",
+        "reading": "しんりん",
+        "katakana": "シンリン",
+        "romaji": "Shinrin",
+        "meaning": "Dense Forest"
       }
     ],
     "featured_word": {
-      "kanji_form": "金よう日",
-      "reading": "きんようび",
-      "katakana": "キンヨウビ",
-      "romaji": "Kinyoubi",
-      "meaning": "Friday"
+      "kanji_form": "森",
+      "reading": "もり",
+      "katakana": "モリ",
+      "romaji": "Mori",
+      "meaning": "Forest"
     },
-    "cycle_day": 54,
+    "cycle_day": 55,
     "cycle_total": 93
   },
-  "updated_at": "2026-11-29T03:12:33.984689+05:00"
+  "updated_at": "2026-11-30T03:13:57.097863+05:00"
 }
