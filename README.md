@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | November 29, 2026 (`2026-11-29`) |
-| **Japanese Date** | 2026年11月29日 |
-| **Reiwa Era** | 令和8年11月29日 (令和八年 十一月二十九日) |
-| **Weekday** | 日曜日（にちようび · Sunday） |
+| **Gregorian Date** | November 30, 2026 (`2026-11-30`) |
+| **Japanese Date** | 2026年11月30日 |
+| **Reiwa Era** | 令和8年11月30日 (令和八年 十一月三十日) |
+| **Weekday** | 月曜日（げつようび · Monday） |
 | **Traditional Month** | 霜月（Shimotsuki — Month of Frost） |
 
 ---
@@ -46,26 +46,26 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 金 — Gold / Money
+### 森 — Forest
 
-- **JLPT Level:** `N5` (Cycle Day 54 of 93)
-- **Reading:** `きん (Kin)`
-- **Hiragana:** `きん`
-- **Katakana:** `キン`
-- **Romaji:** *Kin*
+- **JLPT Level:** `N5` (Cycle Day 55 of 93)
+- **Reading:** `もり (Mori)`
+- **Hiragana:** `もり`
+- **Katakana:** `モリ`
+- **Romaji:** *Mori*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **金よう日** (`きんようび` / *Kinyoubi*): Friday
-- **お金** (`おかね` / *Okane*): Money
+- **森** (`もり` / *Mori*): Forest
+- **しん林** (`しんりん` / *Shinrin*): Dense Forest
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `16`
-- **Unique Kanji Studied:** `16`
+- **Total Days Recorded:** `17`
+- **Unique Kanji Studied:** `17`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-11-29 03:12:35 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-11-30 03:13:57 PKT`)
 
 ---
 
