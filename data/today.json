@@ -1,51 +1,44 @@
 {
-  "date": "2026-11-30",
-  "gregorian": "November 30, 2026",
-  "japanese_date": "2026年11月30日",
-  "weekday": "月曜日",
-  "weekday_reading": "げつようび",
-  "weekday_en": "Monday",
-  "era_date": "令和8年11月30日",
-  "era_traditional": "令和八年 十一月三十日",
+  "date": "2026-12-01",
+  "gregorian": "December 01, 2026",
+  "japanese_date": "2026年12月1日",
+  "weekday": "火曜日",
+  "weekday_reading": "かようび",
+  "weekday_en": "Tuesday",
+  "era_date": "令和8年12月1日",
+  "era_traditional": "令和八年 十二月一日",
   "wafuu_month": {
-    "kanji": "霜月",
-    "romaji": "Shimotsuki",
-    "meaning": "Month of Frost"
+    "kanji": "師走",
+    "romaji": "Shiwasu",
+    "meaning": "Month of Busy Masters"
   },
   "selected_kanji": {
-    "id": 48,
-    "kanji": "森",
-    "reading_raw": "もり (Mori)",
-    "hiragana": "もり",
-    "katakana": "モリ",
-    "romaji": "Mori",
-    "meaning": "Forest",
+    "id": 8,
+    "kanji": "口",
+    "reading_raw": "くち (Kuchi)",
+    "hiragana": "くち",
+    "katakana": "クチ",
+    "romaji": "Kuchi",
+    "meaning": "Mouth",
     "jlpt": "N5",
     "examples": [
       {
-        "kanji_form": "森",
-        "reading": "もり",
-        "katakana": "モリ",
-        "romaji": "Mori",
-        "meaning": "Forest"
-      },
-      {
-        "kanji_form": "しん林",
-        "reading": "しんりん",
-        "katakana": "シンリン",
-        "romaji": "Shinrin",
-        "meaning": "Dense Forest"
+        "kanji_form": "口",
+        "reading": "くち",
+        "katakana": "クチ",
+        "romaji": "Kuchi",
+        "meaning": "Mouth"
       }
     ],
     "featured_word": {
-      "kanji_form": "森",
-      "reading": "もり",
-      "katakana": "モリ",
-      "romaji": "Mori",
-      "meaning": "Forest"
+      "kanji_form": "口",
+      "reading": "くち",
+      "katakana": "クチ",
+      "romaji": "Kuchi",
+      "meaning": "Mouth"
     },
-    "cycle_day": 55,
+    "cycle_day": 56,
     "cycle_total": 93
   },
-  "updated_at": "2026-11-30T03:13:57.097863+05:00"
+  "updated_at": "2026-12-01T10:59:07.618531+05:00"
 }
