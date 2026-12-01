@@ -32,11 +32,11 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | November 30, 2026 (`2026-11-30`) |
-| **Japanese Date** | 2026年11月30日 |
-| **Reiwa Era** | 令和8年11月30日 (令和八年 十一月三十日) |
-| **Weekday** | 月曜日（げつようび · Monday） |
-| **Traditional Month** | 霜月（Shimotsuki — Month of Frost） |
+| **Gregorian Date** | December 01, 2026 (`2026-12-01`) |
+| **Japanese Date** | 2026年12月1日 |
+| **Reiwa Era** | 令和8年12月1日 (令和八年 十二月一日) |
+| **Weekday** | 火曜日（かようび · Tuesday） |
+| **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
 
@@ -46,26 +46,25 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 森 — Forest
+### 口 — Mouth
 
-- **JLPT Level:** `N5` (Cycle Day 55 of 93)
-- **Reading:** `もり (Mori)`
-- **Hiragana:** `もり`
-- **Katakana:** `モリ`
-- **Romaji:** *Mori*
+- **JLPT Level:** `N5` (Cycle Day 56 of 93)
+- **Reading:** `くち (Kuchi)`
+- **Hiragana:** `くち`
+- **Katakana:** `クチ`
+- **Romaji:** *Kuchi*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **森** (`もり` / *Mori*): Forest
-- **しん林** (`しんりん` / *Shinrin*): Dense Forest
+- **口** (`くち` / *Kuchi*): Mouth
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `17`
-- **Unique Kanji Studied:** `17`
+- **Total Days Recorded:** `18`
+- **Unique Kanji Studied:** `18`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-11-30 03:13:57 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-01 10:59:08 PKT`)
 
 ---
 
