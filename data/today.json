@@ -1,44 +1,58 @@
 {
-  "date": "2026-12-01",
-  "gregorian": "December 01, 2026",
-  "japanese_date": "2026年12月1日",
-  "weekday": "火曜日",
-  "weekday_reading": "かようび",
-  "weekday_en": "Tuesday",
-  "era_date": "令和8年12月1日",
-  "era_traditional": "令和八年 十二月一日",
+  "date": "2026-12-02",
+  "gregorian": "December 02, 2026",
+  "japanese_date": "2026年12月2日",
+  "weekday": "水曜日",
+  "weekday_reading": "すいようび",
+  "weekday_en": "Wednesday",
+  "era_date": "令和8年12月2日",
+  "era_traditional": "令和八年 十二月二日",
   "wafuu_month": {
     "kanji": "師走",
     "romaji": "Shiwasu",
     "meaning": "Month of Busy Masters"
   },
   "selected_kanji": {
-    "id": 8,
-    "kanji": "口",
-    "reading_raw": "くち (Kuchi)",
-    "hiragana": "くち",
-    "katakana": "クチ",
-    "romaji": "Kuchi",
-    "meaning": "Mouth",
+    "id": 49,
+    "kanji": "間",
+    "reading_raw": "あいだ (Aida)",
+    "hiragana": "あいだ",
+    "katakana": "アイダ",
+    "romaji": "Aida",
+    "meaning": "Between / Interval",
     "jlpt": "N5",
     "examples": [
       {
-        "kanji_form": "口",
-        "reading": "くち",
-        "katakana": "クチ",
-        "romaji": "Kuchi",
-        "meaning": "Mouth"
+        "kanji_form": "間",
+        "reading": "あいだ",
+        "katakana": "アイダ",
+        "romaji": "Aida",
+        "meaning": "Between"
+      },
+      {
+        "kanji_form": "じ間",
+        "reading": "じかん",
+        "katakana": "ジカン",
+        "romaji": "Jikan",
+        "meaning": "Time / Hours"
+      },
+      {
+        "kanji_form": "しゅう間",
+        "reading": "しゅうかん",
+        "katakana": "シュウカン",
+        "romaji": "Shuukan",
+        "meaning": "Week / Duration"
       }
     ],
     "featured_word": {
-      "kanji_form": "口",
-      "reading": "くち",
-      "katakana": "クチ",
-      "romaji": "Kuchi",
-      "meaning": "Mouth"
+      "kanji_form": "間",
+      "reading": "あいだ",
+      "katakana": "アイダ",
+      "romaji": "Aida",
+      "meaning": "Between"
     },
-    "cycle_day": 56,
+    "cycle_day": 57,
     "cycle_total": 93
   },
-  "updated_at": "2026-12-01T10:59:07.618531+05:00"
+  "updated_at": "2026-12-02T18:12:33.467929+05:00"
 }
