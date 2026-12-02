@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 01, 2026 (`2026-12-01`) |
-| **Japanese Date** | 2026年12月1日 |
-| **Reiwa Era** | 令和8年12月1日 (令和八年 十二月一日) |
-| **Weekday** | 火曜日（かようび · Tuesday） |
+| **Gregorian Date** | December 02, 2026 (`2026-12-02`) |
+| **Japanese Date** | 2026年12月2日 |
+| **Reiwa Era** | 令和8年12月2日 (令和八年 十二月二日) |
+| **Weekday** | 水曜日（すいようび · Wednesday） |
 | **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
@@ -46,25 +46,27 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 口 — Mouth
+### 間 — Between / Interval
 
-- **JLPT Level:** `N5` (Cycle Day 56 of 93)
-- **Reading:** `くち (Kuchi)`
-- **Hiragana:** `くち`
-- **Katakana:** `クチ`
-- **Romaji:** *Kuchi*
+- **JLPT Level:** `N5` (Cycle Day 57 of 93)
+- **Reading:** `あいだ (Aida)`
+- **Hiragana:** `あいだ`
+- **Katakana:** `アイダ`
+- **Romaji:** *Aida*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **口** (`くち` / *Kuchi*): Mouth
+- **間** (`あいだ` / *Aida*): Between
+- **じ間** (`じかん` / *Jikan*): Time / Hours
+- **しゅう間** (`しゅうかん` / *Shuukan*): Week / Duration
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `18`
-- **Unique Kanji Studied:** `18`
+- **Total Days Recorded:** `19`
+- **Unique Kanji Studied:** `19`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-01 10:59:08 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-02 18:12:34 PKT`)
 
 ---
 
