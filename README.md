@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 02, 2026 (`2026-12-02`) |
-| **Japanese Date** | 2026年12月2日 |
-| **Reiwa Era** | 令和8年12月2日 (令和八年 十二月二日) |
-| **Weekday** | 水曜日（すいようび · Wednesday） |
+| **Gregorian Date** | December 03, 2026 (`2026-12-03`) |
+| **Japanese Date** | 2026年12月3日 |
+| **Reiwa Era** | 令和8年12月3日 (令和八年 十二月三日) |
+| **Weekday** | 木曜日（もくようび · Thursday） |
 | **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
@@ -46,27 +46,27 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 間 — Between / Interval
+### 教 — Teach
 
-- **JLPT Level:** `N5` (Cycle Day 57 of 93)
-- **Reading:** `あいだ (Aida)`
-- **Hiragana:** `あいだ`
-- **Katakana:** `アイダ`
-- **Romaji:** *Aida*
+- **JLPT Level:** `N5` (Cycle Day 58 of 93)
+- **Reading:** `おしえる (Oshieru)`
+- **Hiragana:** `おしえる`
+- **Katakana:** `オシエル`
+- **Romaji:** *Oshieru*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **間** (`あいだ` / *Aida*): Between
-- **じ間** (`じかん` / *Jikan*): Time / Hours
-- **しゅう間** (`しゅうかん` / *Shuukan*): Week / Duration
+- **教える** (`おしえる` / *Oshieru*): To teach
+- **教しつ** (`きょうしつ` / *Kyoushitsu*): Classroom
+- **教し** (`きょうし` / *Kyoushi*): Teacher
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `19`
-- **Unique Kanji Studied:** `19`
+- **Total Days Recorded:** `20`
+- **Unique Kanji Studied:** `20`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-02 18:12:34 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-03 22:25:35 PKT`)
 
 ---
 
