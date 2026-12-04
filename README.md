@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 03, 2026 (`2026-12-03`) |
-| **Japanese Date** | 2026年12月3日 |
-| **Reiwa Era** | 令和8年12月3日 (令和八年 十二月三日) |
-| **Weekday** | 木曜日（もくようび · Thursday） |
+| **Gregorian Date** | December 05, 2026 (`2026-12-05`) |
+| **Japanese Date** | 2026年12月5日 |
+| **Reiwa Era** | 令和8年12月5日 (令和八年 十二月五日) |
+| **Weekday** | 土曜日（どようび · Saturday） |
 | **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
@@ -46,27 +46,27 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 教 — Teach
+### 何 — What
 
-- **JLPT Level:** `N5` (Cycle Day 58 of 93)
-- **Reading:** `おしえる (Oshieru)`
-- **Hiragana:** `おしえる`
-- **Katakana:** `オシエル`
-- **Romaji:** *Oshieru*
+- **JLPT Level:** `N5` (Cycle Day 60 of 93)
+- **Reading:** `なに (Nani)`
+- **Hiragana:** `なに`
+- **Katakana:** `ナニ`
+- **Romaji:** *Nani*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **教える** (`おしえる` / *Oshieru*): To teach
-- **教しつ** (`きょうしつ` / *Kyoushitsu*): Classroom
-- **教し** (`きょうし` / *Kyoushi*): Teacher
+- **何** (`なに` / *Nani*): What
+- **何人** (`なんにん` / *Nannin*): How many people
+- **何じ** (`なんじ` / *Nanji*): What time
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `20`
-- **Unique Kanji Studied:** `20`
+- **Total Days Recorded:** `21`
+- **Unique Kanji Studied:** `21`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-03 22:25:35 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-05 03:40:27 PKT`)
 
 ---
 
