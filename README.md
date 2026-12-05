@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 05, 2026 (`2026-12-05`) |
-| **Japanese Date** | 2026年12月5日 |
-| **Reiwa Era** | 令和8年12月5日 (令和八年 十二月五日) |
-| **Weekday** | 土曜日（どようび · Saturday） |
+| **Gregorian Date** | December 06, 2026 (`2026-12-06`) |
+| **Japanese Date** | 2026年12月6日 |
+| **Reiwa Era** | 令和8年12月6日 (令和八年 十二月六日) |
+| **Weekday** | 日曜日（にちようび · Sunday） |
 | **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
@@ -46,27 +46,26 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 何 — What
+### 体 — Body
 
-- **JLPT Level:** `N5` (Cycle Day 60 of 93)
-- **Reading:** `なに (Nani)`
-- **Hiragana:** `なに`
-- **Katakana:** `ナニ`
-- **Romaji:** *Nani*
+- **JLPT Level:** `N5` (Cycle Day 61 of 93)
+- **Reading:** `からだ (Karada)`
+- **Hiragana:** `からだ`
+- **Katakana:** `カラダ`
+- **Romaji:** *Karada*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **何** (`なに` / *Nani*): What
-- **何人** (`なんにん` / *Nannin*): How many people
-- **何じ** (`なんじ` / *Nanji*): What time
+- **体** (`からだ` / *Karada*): Body
+- **体力** (`たいりょく` / *Tairyoku*): Physical strength
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `21`
-- **Unique Kanji Studied:** `21`
+- **Total Days Recorded:** `22`
+- **Unique Kanji Studied:** `22`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-05 03:40:27 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-06 03:26:12 PKT`)
 
 ---
 
