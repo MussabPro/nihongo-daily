@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 06, 2026 (`2026-12-06`) |
-| **Japanese Date** | 2026年12月6日 |
-| **Reiwa Era** | 令和8年12月6日 (令和八年 十二月六日) |
-| **Weekday** | 日曜日（にちようび · Sunday） |
+| **Gregorian Date** | December 07, 2026 (`2026-12-07`) |
+| **Japanese Date** | 2026年12月7日 |
+| **Reiwa Era** | 令和8年12月7日 (令和八年 十二月七日) |
+| **Weekday** | 月曜日（げつようび · Monday） |
 | **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
@@ -46,26 +46,27 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 体 — Body
+### 行 — Go
 
-- **JLPT Level:** `N5` (Cycle Day 61 of 93)
-- **Reading:** `からだ (Karada)`
-- **Hiragana:** `からだ`
-- **Katakana:** `カラダ`
-- **Romaji:** *Karada*
+- **JLPT Level:** `N5` (Cycle Day 62 of 93)
+- **Reading:** `いく (Iku)`
+- **Hiragana:** `いく`
+- **Katakana:** `イク`
+- **Romaji:** *Iku*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **体** (`からだ` / *Karada*): Body
-- **体力** (`たいりょく` / *Tairyoku*): Physical strength
+- **行く** (`いく` / *Iku*): To go
+- **りょ行** (`りょこう` / *Ryokou*): Travel
+- **行じ** (`ぎょうじ` / *Gyouji*): Event
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `22`
-- **Unique Kanji Studied:** `22`
+- **Total Days Recorded:** `23`
+- **Unique Kanji Studied:** `23`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-06 03:26:12 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-07 03:27:33 PKT`)
 
 ---
 
