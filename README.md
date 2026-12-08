@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 07, 2026 (`2026-12-07`) |
-| **Japanese Date** | 2026年12月7日 |
-| **Reiwa Era** | 令和8年12月7日 (令和八年 十二月七日) |
-| **Weekday** | 月曜日（げつようび · Monday） |
+| **Gregorian Date** | December 08, 2026 (`2026-12-08`) |
+| **Japanese Date** | 2026年12月8日 |
+| **Reiwa Era** | 令和8年12月8日 (令和八年 十二月八日) |
+| **Weekday** | 火曜日（かようび · Tuesday） |
 | **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
@@ -46,27 +46,27 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 行 — Go
+### 食 — Eat / Food
 
-- **JLPT Level:** `N5` (Cycle Day 62 of 93)
-- **Reading:** `いく (Iku)`
-- **Hiragana:** `いく`
-- **Katakana:** `イク`
-- **Romaji:** *Iku*
+- **JLPT Level:** `N5` (Cycle Day 63 of 93)
+- **Reading:** `たべる (Taberu)`
+- **Hiragana:** `たべる`
+- **Katakana:** `タベル`
+- **Romaji:** *Taberu*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **行く** (`いく` / *Iku*): To go
-- **りょ行** (`りょこう` / *Ryokou*): Travel
-- **行じ** (`ぎょうじ` / *Gyouji*): Event
+- **食べる** (`たべる` / *Taberu*): To eat
+- **食じ** (`しょくじ` / *Shokuji*): Meal
+- **ちょう食** (`ちょうしょく` / *Choushoku*): Breakfast
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `23`
-- **Unique Kanji Studied:** `23`
+- **Total Days Recorded:** `24`
+- **Unique Kanji Studied:** `24`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-07 03:27:33 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-08 09:33:22 PKT`)
 
 ---
 
