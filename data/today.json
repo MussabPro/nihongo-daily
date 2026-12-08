@@ -1,58 +1,58 @@
 {
-  "date": "2026-12-07",
-  "gregorian": "December 07, 2026",
-  "japanese_date": "2026年12月7日",
-  "weekday": "月曜日",
-  "weekday_reading": "げつようび",
-  "weekday_en": "Monday",
-  "era_date": "令和8年12月7日",
-  "era_traditional": "令和八年 十二月七日",
+  "date": "2026-12-08",
+  "gregorian": "December 08, 2026",
+  "japanese_date": "2026年12月8日",
+  "weekday": "火曜日",
+  "weekday_reading": "かようび",
+  "weekday_en": "Tuesday",
+  "era_date": "令和8年12月8日",
+  "era_traditional": "令和八年 十二月八日",
   "wafuu_month": {
     "kanji": "師走",
     "romaji": "Shiwasu",
     "meaning": "Month of Busy Masters"
   },
   "selected_kanji": {
-    "id": 82,
-    "kanji": "行",
-    "reading_raw": "いく (Iku)",
-    "hiragana": "いく",
-    "katakana": "イク",
-    "romaji": "Iku",
-    "meaning": "Go",
+    "id": 85,
+    "kanji": "食",
+    "reading_raw": "たべる (Taberu)",
+    "hiragana": "たべる",
+    "katakana": "タベル",
+    "romaji": "Taberu",
+    "meaning": "Eat / Food",
     "jlpt": "N5",
     "examples": [
       {
-        "kanji_form": "行く",
-        "reading": "いく",
-        "katakana": "イク",
-        "romaji": "Iku",
-        "meaning": "To go"
+        "kanji_form": "食べる",
+        "reading": "たべる",
+        "katakana": "タベル",
+        "romaji": "Taberu",
+        "meaning": "To eat"
       },
       {
-        "kanji_form": "りょ行",
-        "reading": "りょこう",
-        "katakana": "リョコウ",
-        "romaji": "Ryokou",
-        "meaning": "Travel"
+        "kanji_form": "食じ",
+        "reading": "しょくじ",
+        "katakana": "ショクジ",
+        "romaji": "Shokuji",
+        "meaning": "Meal"
       },
       {
-        "kanji_form": "行じ",
-        "reading": "ぎょうじ",
-        "katakana": "ギョウジ",
-        "romaji": "Gyouji",
-        "meaning": "Event"
+        "kanji_form": "ちょう食",
+        "reading": "ちょうしょく",
+        "katakana": "チョウショク",
+        "romaji": "Choushoku",
+        "meaning": "Breakfast"
       }
     ],
     "featured_word": {
-      "kanji_form": "行く",
-      "reading": "いく",
-      "katakana": "イク",
-      "romaji": "Iku",
-      "meaning": "To go"
+      "kanji_form": "食べる",
+      "reading": "たべる",
+      "katakana": "タベル",
+      "romaji": "Taberu",
+      "meaning": "To eat"
     },
-    "cycle_day": 62,
+    "cycle_day": 63,
     "cycle_total": 93
   },
-  "updated_at": "2026-12-07T03:27:32.398408+05:00"
+  "updated_at": "2026-12-08T09:33:21.249632+05:00"
 }
