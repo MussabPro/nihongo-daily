@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 08, 2026 (`2026-12-08`) |
-| **Japanese Date** | 2026年12月8日 |
-| **Reiwa Era** | 令和8年12月8日 (令和八年 十二月八日) |
-| **Weekday** | 火曜日（かようび · Tuesday） |
+| **Gregorian Date** | December 09, 2026 (`2026-12-09`) |
+| **Japanese Date** | 2026年12月9日 |
+| **Reiwa Era** | 令和8年12月9日 (令和八年 十二月九日) |
+| **Weekday** | 水曜日（すいようび · Wednesday） |
 | **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
@@ -46,27 +46,27 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 食 — Eat / Food
+### 肉 — Meat
 
-- **JLPT Level:** `N5` (Cycle Day 63 of 93)
-- **Reading:** `たべる (Taberu)`
-- **Hiragana:** `たべる`
-- **Katakana:** `タベル`
-- **Romaji:** *Taberu*
+- **JLPT Level:** `N5` (Cycle Day 64 of 93)
+- **Reading:** `にく (Niku)`
+- **Hiragana:** `にく`
+- **Katakana:** `ニク`
+- **Romaji:** *Niku*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **食べる** (`たべる` / *Taberu*): To eat
-- **食じ** (`しょくじ` / *Shokuji*): Meal
-- **ちょう食** (`ちょうしょく` / *Choushoku*): Breakfast
+- **肉** (`にく` / *Niku*): Meat
+- **ぎゅう肉** (`ぎゅうにく` / *Gyuuniku*): Beef
+- **肉体** (`にくたい` / *Nikutai*): Physical body
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `24`
-- **Unique Kanji Studied:** `24`
+- **Total Days Recorded:** `25`
+- **Unique Kanji Studied:** `25`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-08 09:33:22 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-09 06:24:32 PKT`)
 
 ---
 
