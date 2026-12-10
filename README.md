@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 09, 2026 (`2026-12-09`) |
-| **Japanese Date** | 2026年12月9日 |
-| **Reiwa Era** | 令和8年12月9日 (令和八年 十二月九日) |
-| **Weekday** | 水曜日（すいようび · Wednesday） |
+| **Gregorian Date** | December 10, 2026 (`2026-12-10`) |
+| **Japanese Date** | 2026年12月10日 |
+| **Reiwa Era** | 令和8年12月10日 (令和八年 十二月十日) |
+| **Weekday** | 木曜日（もくようび · Thursday） |
 | **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
@@ -46,27 +46,27 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 肉 — Meat
+### 牛 — Cow
 
-- **JLPT Level:** `N5` (Cycle Day 64 of 93)
-- **Reading:** `にく (Niku)`
-- **Hiragana:** `にく`
-- **Katakana:** `ニク`
-- **Romaji:** *Niku*
+- **JLPT Level:** `N5` (Cycle Day 65 of 93)
+- **Reading:** `うし (Ushi)`
+- **Hiragana:** `うし`
+- **Katakana:** `ウシ`
+- **Romaji:** *Ushi*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **肉** (`にく` / *Niku*): Meat
-- **ぎゅう肉** (`ぎゅうにく` / *Gyuuniku*): Beef
-- **肉体** (`にくたい` / *Nikutai*): Physical body
+- **牛** (`うし` / *Ushi*): Cow
+- **牛肉** (`ぎゅうにく` / *Gyuuniku*): Beef
+- **牛にゅう** (`ぎゅうにゅう` / *Gyuunyuu*): Milk
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `25`
-- **Unique Kanji Studied:** `25`
+- **Total Days Recorded:** `26`
+- **Unique Kanji Studied:** `26`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-09 06:24:32 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-10 10:52:35 PKT`)
 
 ---
 
