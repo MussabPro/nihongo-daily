@@ -1,58 +1,58 @@
 {
-  "date": "2026-12-09",
-  "gregorian": "December 09, 2026",
-  "japanese_date": "2026年12月9日",
-  "weekday": "水曜日",
-  "weekday_reading": "すいようび",
-  "weekday_en": "Wednesday",
-  "era_date": "令和8年12月9日",
-  "era_traditional": "令和八年 十二月九日",
+  "date": "2026-12-10",
+  "gregorian": "December 10, 2026",
+  "japanese_date": "2026年12月10日",
+  "weekday": "木曜日",
+  "weekday_reading": "もくようび",
+  "weekday_en": "Thursday",
+  "era_date": "令和8年12月10日",
+  "era_traditional": "令和八年 十二月十日",
   "wafuu_month": {
     "kanji": "師走",
     "romaji": "Shiwasu",
     "meaning": "Month of Busy Masters"
   },
   "selected_kanji": {
-    "id": 64,
-    "kanji": "肉",
-    "reading_raw": "にく (Niku)",
-    "hiragana": "にく",
-    "katakana": "ニク",
-    "romaji": "Niku",
-    "meaning": "Meat",
+    "id": 68,
+    "kanji": "牛",
+    "reading_raw": "うし (Ushi)",
+    "hiragana": "うし",
+    "katakana": "ウシ",
+    "romaji": "Ushi",
+    "meaning": "Cow",
     "jlpt": "N5",
     "examples": [
       {
-        "kanji_form": "肉",
-        "reading": "にく",
-        "katakana": "ニク",
-        "romaji": "Niku",
-        "meaning": "Meat"
+        "kanji_form": "牛",
+        "reading": "うし",
+        "katakana": "ウシ",
+        "romaji": "Ushi",
+        "meaning": "Cow"
       },
       {
-        "kanji_form": "ぎゅう肉",
+        "kanji_form": "牛肉",
         "reading": "ぎゅうにく",
         "katakana": "ギュウニク",
         "romaji": "Gyuuniku",
         "meaning": "Beef"
       },
       {
-        "kanji_form": "肉体",
-        "reading": "にくたい",
-        "katakana": "ニクタイ",
-        "romaji": "Nikutai",
-        "meaning": "Physical body"
+        "kanji_form": "牛にゅう",
+        "reading": "ぎゅうにゅう",
+        "katakana": "ギュウニュウ",
+        "romaji": "Gyuunyuu",
+        "meaning": "Milk"
       }
     ],
     "featured_word": {
-      "kanji_form": "肉",
-      "reading": "にく",
-      "katakana": "ニク",
-      "romaji": "Niku",
-      "meaning": "Meat"
+      "kanji_form": "牛",
+      "reading": "うし",
+      "katakana": "ウシ",
+      "romaji": "Ushi",
+      "meaning": "Cow"
     },
-    "cycle_day": 64,
+    "cycle_day": 65,
     "cycle_total": 93
   },
-  "updated_at": "2026-12-09T06:24:31.702392+05:00"
+  "updated_at": "2026-12-10T10:52:34.716136+05:00"
 }
