@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 10, 2026 (`2026-12-10`) |
-| **Japanese Date** | 2026年12月10日 |
-| **Reiwa Era** | 令和8年12月10日 (令和八年 十二月十日) |
-| **Weekday** | 木曜日（もくようび · Thursday） |
+| **Gregorian Date** | December 11, 2026 (`2026-12-11`) |
+| **Japanese Date** | 2026年12月11日 |
+| **Reiwa Era** | 令和8年12月11日 (令和八年 十二月十一日) |
+| **Weekday** | 金曜日（きんようび · Friday） |
 | **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
@@ -46,27 +46,26 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 牛 — Cow
+### 魚 — Fish
 
-- **JLPT Level:** `N5` (Cycle Day 65 of 93)
-- **Reading:** `うし (Ushi)`
-- **Hiragana:** `うし`
-- **Katakana:** `ウシ`
-- **Romaji:** *Ushi*
+- **JLPT Level:** `N5` (Cycle Day 66 of 93)
+- **Reading:** `さかな (Sakana)`
+- **Hiragana:** `さかな`
+- **Katakana:** `サカナ`
+- **Romaji:** *Sakana*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **牛** (`うし` / *Ushi*): Cow
-- **牛肉** (`ぎゅうにく` / *Gyuuniku*): Beef
-- **牛にゅう** (`ぎゅうにゅう` / *Gyuunyuu*): Milk
+- **魚** (`さかな` / *Sakana*): Fish
+- **金魚** (`きんぎょ` / *Kingyo*): Goldfish
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `26`
-- **Unique Kanji Studied:** `26`
+- **Total Days Recorded:** `27`
+- **Unique Kanji Studied:** `27`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-10 10:52:35 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-11 12:44:25 PKT`)
 
 ---
 
