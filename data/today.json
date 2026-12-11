@@ -1,58 +1,51 @@
 {
-  "date": "2026-12-10",
-  "gregorian": "December 10, 2026",
-  "japanese_date": "2026年12月10日",
-  "weekday": "木曜日",
-  "weekday_reading": "もくようび",
-  "weekday_en": "Thursday",
-  "era_date": "令和8年12月10日",
-  "era_traditional": "令和八年 十二月十日",
+  "date": "2026-12-11",
+  "gregorian": "December 11, 2026",
+  "japanese_date": "2026年12月11日",
+  "weekday": "金曜日",
+  "weekday_reading": "きんようび",
+  "weekday_en": "Friday",
+  "era_date": "令和8年12月11日",
+  "era_traditional": "令和八年 十二月十一日",
   "wafuu_month": {
     "kanji": "師走",
     "romaji": "Shiwasu",
     "meaning": "Month of Busy Masters"
   },
   "selected_kanji": {
-    "id": 68,
-    "kanji": "牛",
-    "reading_raw": "うし (Ushi)",
-    "hiragana": "うし",
-    "katakana": "ウシ",
-    "romaji": "Ushi",
-    "meaning": "Cow",
+    "id": 71,
+    "kanji": "魚",
+    "reading_raw": "さかな (Sakana)",
+    "hiragana": "さかな",
+    "katakana": "サカナ",
+    "romaji": "Sakana",
+    "meaning": "Fish",
     "jlpt": "N5",
     "examples": [
       {
-        "kanji_form": "牛",
-        "reading": "うし",
-        "katakana": "ウシ",
-        "romaji": "Ushi",
-        "meaning": "Cow"
+        "kanji_form": "魚",
+        "reading": "さかな",
+        "katakana": "サカナ",
+        "romaji": "Sakana",
+        "meaning": "Fish"
       },
       {
-        "kanji_form": "牛肉",
-        "reading": "ぎゅうにく",
-        "katakana": "ギュウニク",
-        "romaji": "Gyuuniku",
-        "meaning": "Beef"
-      },
-      {
-        "kanji_form": "牛にゅう",
-        "reading": "ぎゅうにゅう",
-        "katakana": "ギュウニュウ",
-        "romaji": "Gyuunyuu",
-        "meaning": "Milk"
+        "kanji_form": "金魚",
+        "reading": "きんぎょ",
+        "katakana": "キンギョ",
+        "romaji": "Kingyo",
+        "meaning": "Goldfish"
       }
     ],
     "featured_word": {
-      "kanji_form": "牛",
-      "reading": "うし",
-      "katakana": "ウシ",
-      "romaji": "Ushi",
-      "meaning": "Cow"
+      "kanji_form": "魚",
+      "reading": "さかな",
+      "katakana": "サカナ",
+      "romaji": "Sakana",
+      "meaning": "Fish"
     },
-    "cycle_day": 65,
+    "cycle_day": 66,
     "cycle_total": 93
   },
-  "updated_at": "2026-12-10T10:52:34.716136+05:00"
+  "updated_at": "2026-12-11T12:44:24.093805+05:00"
 }
