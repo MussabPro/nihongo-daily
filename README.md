@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 11, 2026 (`2026-12-11`) |
-| **Japanese Date** | 2026年12月11日 |
-| **Reiwa Era** | 令和8年12月11日 (令和八年 十二月十一日) |
-| **Weekday** | 金曜日（きんようび · Friday） |
+| **Gregorian Date** | December 12, 2026 (`2026-12-12`) |
+| **Japanese Date** | 2026年12月12日 |
+| **Reiwa Era** | 令和8年12月12日 (令和八年 十二月十二日) |
+| **Weekday** | 土曜日（どようび · Saturday） |
 | **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
@@ -46,26 +46,26 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 魚 — Fish
+### 人 — Person
 
-- **JLPT Level:** `N5` (Cycle Day 66 of 93)
-- **Reading:** `さかな (Sakana)`
-- **Hiragana:** `さかな`
-- **Katakana:** `サカナ`
-- **Romaji:** *Sakana*
+- **JLPT Level:** `N5` (Cycle Day 67 of 93)
+- **Reading:** `ひと (Hito)`
+- **Hiragana:** `ひと`
+- **Katakana:** `ヒト`
+- **Romaji:** *Hito*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **魚** (`さかな` / *Sakana*): Fish
-- **金魚** (`きんぎょ` / *Kingyo*): Goldfish
+- **人** (`ひと` / *Hito*): Person
+- **日ほん人** (`にほんじん` / *Nihonjin*): Japanese person
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `27`
-- **Unique Kanji Studied:** `27`
+- **Total Days Recorded:** `28`
+- **Unique Kanji Studied:** `28`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-11 12:44:25 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-12 12:47:42 PKT`)
 
 ---
 
