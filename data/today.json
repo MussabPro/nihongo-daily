@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-11",
-  "gregorian": "December 11, 2026",
-  "japanese_date": "2026年12月11日",
-  "weekday": "金曜日",
-  "weekday_reading": "きんようび",
-  "weekday_en": "Friday",
-  "era_date": "令和8年12月11日",
-  "era_traditional": "令和八年 十二月十一日",
+  "date": "2026-12-12",
+  "gregorian": "December 12, 2026",
+  "japanese_date": "2026年12月12日",
+  "weekday": "土曜日",
+  "weekday_reading": "どようび",
+  "weekday_en": "Saturday",
+  "era_date": "令和8年12月12日",
+  "era_traditional": "令和八年 十二月十二日",
   "wafuu_month": {
     "kanji": "師走",
     "romaji": "Shiwasu",
     "meaning": "Month of Busy Masters"
   },
   "selected_kanji": {
-    "id": 71,
-    "kanji": "魚",
-    "reading_raw": "さかな (Sakana)",
-    "hiragana": "さかな",
-    "katakana": "サカナ",
-    "romaji": "Sakana",
-    "meaning": "Fish",
+    "id": 7,
+    "kanji": "人",
+    "reading_raw": "ひと (Hito)",
+    "hiragana": "ひと",
+    "katakana": "ヒト",
+    "romaji": "Hito",
+    "meaning": "Person",
     "jlpt": "N5",
     "examples": [
       {
-        "kanji_form": "魚",
-        "reading": "さかな",
-        "katakana": "サカナ",
-        "romaji": "Sakana",
-        "meaning": "Fish"
+        "kanji_form": "人",
+        "reading": "ひと",
+        "katakana": "ヒト",
+        "romaji": "Hito",
+        "meaning": "Person"
       },
       {
-        "kanji_form": "金魚",
-        "reading": "きんぎょ",
-        "katakana": "キンギョ",
-        "romaji": "Kingyo",
-        "meaning": "Goldfish"
+        "kanji_form": "日ほん人",
+        "reading": "にほんじん",
+        "katakana": "ニホンジン",
+        "romaji": "Nihonjin",
+        "meaning": "Japanese person"
       }
     ],
     "featured_word": {
-      "kanji_form": "魚",
-      "reading": "さかな",
-      "katakana": "サカナ",
-      "romaji": "Sakana",
-      "meaning": "Fish"
+      "kanji_form": "人",
+      "reading": "ひと",
+      "katakana": "ヒト",
+      "romaji": "Hito",
+      "meaning": "Person"
     },
-    "cycle_day": 66,
+    "cycle_day": 67,
     "cycle_total": 93
   },
-  "updated_at": "2026-12-11T12:44:24.093805+05:00"
+  "updated_at": "2026-12-12T12:47:41.479433+05:00"
 }
