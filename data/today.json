@@ -1,51 +1,44 @@
 {
-  "date": "2026-12-12",
-  "gregorian": "December 12, 2026",
-  "japanese_date": "2026年12月12日",
-  "weekday": "土曜日",
-  "weekday_reading": "どようび",
-  "weekday_en": "Saturday",
-  "era_date": "令和8年12月12日",
-  "era_traditional": "令和八年 十二月十二日",
+  "date": "2026-12-13",
+  "gregorian": "December 13, 2026",
+  "japanese_date": "2026年12月13日",
+  "weekday": "日曜日",
+  "weekday_reading": "にちようび",
+  "weekday_en": "Sunday",
+  "era_date": "令和8年12月13日",
+  "era_traditional": "令和八年 十二月十三日",
   "wafuu_month": {
     "kanji": "師走",
     "romaji": "Shiwasu",
     "meaning": "Month of Busy Masters"
   },
   "selected_kanji": {
-    "id": 7,
-    "kanji": "人",
-    "reading_raw": "ひと (Hito)",
-    "hiragana": "ひと",
-    "katakana": "ヒト",
-    "romaji": "Hito",
-    "meaning": "Person",
+    "id": 15,
+    "kanji": "子",
+    "reading_raw": "こ (Ko)",
+    "hiragana": "こ",
+    "katakana": "コ",
+    "romaji": "Ko",
+    "meaning": "Child",
     "jlpt": "N5",
     "examples": [
       {
-        "kanji_form": "人",
-        "reading": "ひと",
-        "katakana": "ヒト",
-        "romaji": "Hito",
-        "meaning": "Person"
-      },
-      {
-        "kanji_form": "日ほん人",
-        "reading": "にほんじん",
-        "katakana": "ニホンジン",
-        "romaji": "Nihonjin",
-        "meaning": "Japanese person"
+        "kanji_form": "子ども",
+        "reading": "こども",
+        "katakana": "コドモ",
+        "romaji": "Kodomo",
+        "meaning": "Child / Children"
       }
     ],
     "featured_word": {
-      "kanji_form": "人",
-      "reading": "ひと",
-      "katakana": "ヒト",
-      "romaji": "Hito",
-      "meaning": "Person"
+      "kanji_form": "子ども",
+      "reading": "こども",
+      "katakana": "コドモ",
+      "romaji": "Kodomo",
+      "meaning": "Child / Children"
     },
-    "cycle_day": 67,
+    "cycle_day": 68,
     "cycle_total": 93
   },
-  "updated_at": "2026-12-12T12:47:41.479433+05:00"
+  "updated_at": "2026-12-13T11:02:17.924639+05:00"
 }
