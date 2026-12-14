@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 13, 2026 (`2026-12-13`) |
-| **Japanese Date** | 2026年12月13日 |
-| **Reiwa Era** | 令和8年12月13日 (令和八年 十二月十三日) |
-| **Weekday** | 日曜日（にちようび · Sunday） |
+| **Gregorian Date** | December 14, 2026 (`2026-12-14`) |
+| **Japanese Date** | 2026年12月14日 |
+| **Reiwa Era** | 令和8年12月14日 (令和八年 十二月十四日) |
+| **Weekday** | 月曜日（げつようび · Monday） |
 | **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
@@ -46,25 +46,26 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 子 — Child
+### 六 — Six
 
-- **JLPT Level:** `N5` (Cycle Day 68 of 93)
-- **Reading:** `こ (Ko)`
-- **Hiragana:** `こ`
-- **Katakana:** `コ`
-- **Romaji:** *Ko*
+- **JLPT Level:** `N5` (Cycle Day 69 of 93)
+- **Reading:** `ろく (Roku)`
+- **Hiragana:** `ろく`
+- **Katakana:** `ロク`
+- **Romaji:** *Roku*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **子ども** (`こども` / *Kodomo*): Child / Children
+- **六日** (`むいか` / *Muika*): 6th day / 6 days
+- **六つ** (`むっつ` / *Muttsu*): Six items
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `29`
-- **Unique Kanji Studied:** `29`
+- **Total Days Recorded:** `30`
+- **Unique Kanji Studied:** `30`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-13 11:02:18 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-14 10:49:48 PKT`)
 
 ---
 
