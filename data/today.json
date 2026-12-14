@@ -1,44 +1,51 @@
 {
-  "date": "2026-12-13",
-  "gregorian": "December 13, 2026",
-  "japanese_date": "2026年12月13日",
-  "weekday": "日曜日",
-  "weekday_reading": "にちようび",
-  "weekday_en": "Sunday",
-  "era_date": "令和8年12月13日",
-  "era_traditional": "令和八年 十二月十三日",
+  "date": "2026-12-14",
+  "gregorian": "December 14, 2026",
+  "japanese_date": "2026年12月14日",
+  "weekday": "月曜日",
+  "weekday_reading": "げつようび",
+  "weekday_en": "Monday",
+  "era_date": "令和8年12月14日",
+  "era_traditional": "令和八年 十二月十四日",
   "wafuu_month": {
     "kanji": "師走",
     "romaji": "Shiwasu",
     "meaning": "Month of Busy Masters"
   },
   "selected_kanji": {
-    "id": 15,
-    "kanji": "子",
-    "reading_raw": "こ (Ko)",
-    "hiragana": "こ",
-    "katakana": "コ",
-    "romaji": "Ko",
-    "meaning": "Child",
+    "id": 25,
+    "kanji": "六",
+    "reading_raw": "ろく (Roku)",
+    "hiragana": "ろく",
+    "katakana": "ロク",
+    "romaji": "Roku",
+    "meaning": "Six",
     "jlpt": "N5",
     "examples": [
       {
-        "kanji_form": "子ども",
-        "reading": "こども",
-        "katakana": "コドモ",
-        "romaji": "Kodomo",
-        "meaning": "Child / Children"
+        "kanji_form": "六日",
+        "reading": "むいか",
+        "katakana": "ムイカ",
+        "romaji": "Muika",
+        "meaning": "6th day / 6 days"
+      },
+      {
+        "kanji_form": "六つ",
+        "reading": "むっつ",
+        "katakana": "ムッツ",
+        "romaji": "Muttsu",
+        "meaning": "Six items"
       }
     ],
     "featured_word": {
-      "kanji_form": "子ども",
-      "reading": "こども",
-      "katakana": "コドモ",
-      "romaji": "Kodomo",
-      "meaning": "Child / Children"
+      "kanji_form": "六日",
+      "reading": "むいか",
+      "katakana": "ムイカ",
+      "romaji": "Muika",
+      "meaning": "6th day / 6 days"
     },
-    "cycle_day": 68,
+    "cycle_day": 69,
     "cycle_total": 93
   },
-  "updated_at": "2026-12-13T11:02:17.924639+05:00"
+  "updated_at": "2026-12-14T10:49:47.354262+05:00"
 }
