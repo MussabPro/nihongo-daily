@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-14",
-  "gregorian": "December 14, 2026",
-  "japanese_date": "2026年12月14日",
-  "weekday": "月曜日",
-  "weekday_reading": "げつようび",
-  "weekday_en": "Monday",
-  "era_date": "令和8年12月14日",
-  "era_traditional": "令和八年 十二月十四日",
+  "date": "2026-12-15",
+  "gregorian": "December 15, 2026",
+  "japanese_date": "2026年12月15日",
+  "weekday": "火曜日",
+  "weekday_reading": "かようび",
+  "weekday_en": "Tuesday",
+  "era_date": "令和8年12月15日",
+  "era_traditional": "令和八年 十二月十五日",
   "wafuu_month": {
     "kanji": "師走",
     "romaji": "Shiwasu",
     "meaning": "Month of Busy Masters"
   },
   "selected_kanji": {
-    "id": 25,
-    "kanji": "六",
-    "reading_raw": "ろく (Roku)",
-    "hiragana": "ろく",
-    "katakana": "ロク",
-    "romaji": "Roku",
-    "meaning": "Six",
+    "id": 20,
+    "kanji": "私",
+    "reading_raw": "わたし (Watashi)",
+    "hiragana": "わたし",
+    "katakana": "ワタシ",
+    "romaji": "Watashi",
+    "meaning": "I / Me",
     "jlpt": "N5",
     "examples": [
       {
-        "kanji_form": "六日",
-        "reading": "むいか",
-        "katakana": "ムイカ",
-        "romaji": "Muika",
-        "meaning": "6th day / 6 days"
+        "kanji_form": "私",
+        "reading": "わたし",
+        "katakana": "ワタシ",
+        "romaji": "Watashi",
+        "meaning": "I / Me"
       },
       {
-        "kanji_form": "六つ",
-        "reading": "むっつ",
-        "katakana": "ムッツ",
-        "romaji": "Muttsu",
-        "meaning": "Six items"
+        "kanji_form": "私りつ",
+        "reading": "しりつ",
+        "katakana": "シリツ",
+        "romaji": "Shiritsu",
+        "meaning": "Private (institution)"
       }
     ],
     "featured_word": {
-      "kanji_form": "六日",
-      "reading": "むいか",
-      "katakana": "ムイカ",
-      "romaji": "Muika",
-      "meaning": "6th day / 6 days"
+      "kanji_form": "私",
+      "reading": "わたし",
+      "katakana": "ワタシ",
+      "romaji": "Watashi",
+      "meaning": "I / Me"
     },
-    "cycle_day": 69,
+    "cycle_day": 70,
     "cycle_total": 93
   },
-  "updated_at": "2026-12-14T10:49:47.354262+05:00"
+  "updated_at": "2026-12-15T17:08:51.108792+05:00"
 }
