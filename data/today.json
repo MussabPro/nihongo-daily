@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-16",
-  "gregorian": "December 16, 2026",
-  "japanese_date": "2026年12月16日",
-  "weekday": "水曜日",
-  "weekday_reading": "すいようび",
-  "weekday_en": "Wednesday",
-  "era_date": "令和8年12月16日",
-  "era_traditional": "令和八年 十二月十六日",
+  "date": "2026-12-17",
+  "gregorian": "December 17, 2026",
+  "japanese_date": "2026年12月17日",
+  "weekday": "木曜日",
+  "weekday_reading": "もくようび",
+  "weekday_en": "Thursday",
+  "era_date": "令和8年12月17日",
+  "era_traditional": "令和八年 十二月十七日",
   "wafuu_month": {
     "kanji": "師走",
     "romaji": "Shiwasu",
     "meaning": "Month of Busy Masters"
   },
   "selected_kanji": {
-    "id": 43,
-    "kanji": "休",
-    "reading_raw": "やすむ (Yasumu)",
-    "hiragana": "やすむ",
-    "katakana": "ヤスム",
-    "romaji": "Yasumu",
-    "meaning": "Rest",
+    "id": 38,
+    "kanji": "半",
+    "reading_raw": "はん (Han)",
+    "hiragana": "はん",
+    "katakana": "ハン",
+    "romaji": "Han",
+    "meaning": "Half",
     "jlpt": "N5",
     "examples": [
       {
-        "kanji_form": "休む",
-        "reading": "やすむ",
-        "katakana": "ヤスム",
-        "romaji": "Yasumu",
-        "meaning": "To rest"
+        "kanji_form": "半分",
+        "reading": "はんぶん",
+        "katakana": "ハンブン",
+        "romaji": "Hanbun",
+        "meaning": "Half"
       },
       {
-        "kanji_form": "休日",
-        "reading": "きゅうじつ",
-        "katakana": "キュウジツ",
-        "romaji": "Kyuujitsu",
-        "meaning": "Holiday / Rest day"
+        "kanji_form": "三じ半",
+        "reading": "さんじはん",
+        "katakana": "サンジハン",
+        "romaji": "Sanjihan",
+        "meaning": "Half past three"
       }
     ],
     "featured_word": {
-      "kanji_form": "休む",
-      "reading": "やすむ",
-      "katakana": "ヤスム",
-      "romaji": "Yasumu",
-      "meaning": "To rest"
+      "kanji_form": "半分",
+      "reading": "はんぶん",
+      "katakana": "ハンブン",
+      "romaji": "Hanbun",
+      "meaning": "Half"
     },
-    "cycle_day": 71,
+    "cycle_day": 72,
     "cycle_total": 93
   },
-  "updated_at": "2026-12-16T12:25:44.867975+05:00"
+  "updated_at": "2026-12-17T03:43:17.060511+05:00"
 }
