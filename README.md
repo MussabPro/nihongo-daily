@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 15, 2026 (`2026-12-15`) |
-| **Japanese Date** | 2026年12月15日 |
-| **Reiwa Era** | 令和8年12月15日 (令和八年 十二月十五日) |
-| **Weekday** | 火曜日（かようび · Tuesday） |
+| **Gregorian Date** | December 16, 2026 (`2026-12-16`) |
+| **Japanese Date** | 2026年12月16日 |
+| **Reiwa Era** | 令和8年12月16日 (令和八年 十二月十六日) |
+| **Weekday** | 水曜日（すいようび · Wednesday） |
 | **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
@@ -46,26 +46,26 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 私 — I / Me
+### 休 — Rest
 
-- **JLPT Level:** `N5` (Cycle Day 70 of 93)
-- **Reading:** `わたし (Watashi)`
-- **Hiragana:** `わたし`
-- **Katakana:** `ワタシ`
-- **Romaji:** *Watashi*
+- **JLPT Level:** `N5` (Cycle Day 71 of 93)
+- **Reading:** `やすむ (Yasumu)`
+- **Hiragana:** `やすむ`
+- **Katakana:** `ヤスム`
+- **Romaji:** *Yasumu*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **私** (`わたし` / *Watashi*): I / Me
-- **私りつ** (`しりつ` / *Shiritsu*): Private (institution)
+- **休む** (`やすむ` / *Yasumu*): To rest
+- **休日** (`きゅうじつ` / *Kyuujitsu*): Holiday / Rest day
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `31`
-- **Unique Kanji Studied:** `31`
+- **Total Days Recorded:** `32`
+- **Unique Kanji Studied:** `32`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-15 17:08:52 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-16 12:25:45 PKT`)
 
 ---
 
