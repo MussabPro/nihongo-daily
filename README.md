@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 17, 2026 (`2026-12-17`) |
-| **Japanese Date** | 2026年12月17日 |
-| **Reiwa Era** | 令和8年12月17日 (令和八年 十二月十七日) |
-| **Weekday** | 木曜日（もくようび · Thursday） |
+| **Gregorian Date** | December 18, 2026 (`2026-12-18`) |
+| **Japanese Date** | 2026年12月18日 |
+| **Reiwa Era** | 令和8年12月18日 (令和八年 十二月十八日) |
+| **Weekday** | 金曜日（きんようび · Friday） |
 | **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
@@ -46,26 +46,27 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 半 — Half
+### 低 — Low
 
-- **JLPT Level:** `N5` (Cycle Day 72 of 93)
-- **Reading:** `はん (Han)`
-- **Hiragana:** `はん`
-- **Katakana:** `ハン`
-- **Romaji:** *Han*
+- **JLPT Level:** `N5` (Cycle Day 73 of 93)
+- **Reading:** `ひくい (Hikui)`
+- **Hiragana:** `ひくい`
+- **Katakana:** `ヒクイ`
+- **Romaji:** *Hikui*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **半分** (`はんぶん` / *Hanbun*): Half
-- **三じ半** (`さんじはん` / *Sanjihan*): Half past three
+- **低い** (`ひくい` / *Hikui*): Low
+- **低下** (`ていか` / *Teika*): Decline
+- **低おん** (`ていおん` / *Teion*): Low temperature
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `33`
-- **Unique Kanji Studied:** `33`
+- **Total Days Recorded:** `34`
+- **Unique Kanji Studied:** `34`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-17 03:43:17 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-18 00:52:54 PKT`)
 
 ---
 
