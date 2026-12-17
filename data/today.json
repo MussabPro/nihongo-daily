@@ -1,51 +1,58 @@
 {
-  "date": "2026-12-17",
-  "gregorian": "December 17, 2026",
-  "japanese_date": "2026年12月17日",
-  "weekday": "木曜日",
-  "weekday_reading": "もくようび",
-  "weekday_en": "Thursday",
-  "era_date": "令和8年12月17日",
-  "era_traditional": "令和八年 十二月十七日",
+  "date": "2026-12-18",
+  "gregorian": "December 18, 2026",
+  "japanese_date": "2026年12月18日",
+  "weekday": "金曜日",
+  "weekday_reading": "きんようび",
+  "weekday_en": "Friday",
+  "era_date": "令和8年12月18日",
+  "era_traditional": "令和八年 十二月十八日",
   "wafuu_month": {
     "kanji": "師走",
     "romaji": "Shiwasu",
     "meaning": "Month of Busy Masters"
   },
   "selected_kanji": {
-    "id": 38,
-    "kanji": "半",
-    "reading_raw": "はん (Han)",
-    "hiragana": "はん",
-    "katakana": "ハン",
-    "romaji": "Han",
-    "meaning": "Half",
+    "id": 78,
+    "kanji": "低",
+    "reading_raw": "ひくい (Hikui)",
+    "hiragana": "ひくい",
+    "katakana": "ヒクイ",
+    "romaji": "Hikui",
+    "meaning": "Low",
     "jlpt": "N5",
     "examples": [
       {
-        "kanji_form": "半分",
-        "reading": "はんぶん",
-        "katakana": "ハンブン",
-        "romaji": "Hanbun",
-        "meaning": "Half"
+        "kanji_form": "低い",
+        "reading": "ひくい",
+        "katakana": "ヒクイ",
+        "romaji": "Hikui",
+        "meaning": "Low"
       },
       {
-        "kanji_form": "三じ半",
-        "reading": "さんじはん",
-        "katakana": "サンジハン",
-        "romaji": "Sanjihan",
-        "meaning": "Half past three"
+        "kanji_form": "低下",
+        "reading": "ていか",
+        "katakana": "テイカ",
+        "romaji": "Teika",
+        "meaning": "Decline"
+      },
+      {
+        "kanji_form": "低おん",
+        "reading": "ていおん",
+        "katakana": "テイオン",
+        "romaji": "Teion",
+        "meaning": "Low temperature"
       }
     ],
     "featured_word": {
-      "kanji_form": "半分",
-      "reading": "はんぶん",
-      "katakana": "ハンブン",
-      "romaji": "Hanbun",
-      "meaning": "Half"
+      "kanji_form": "低い",
+      "reading": "ひくい",
+      "katakana": "ヒクイ",
+      "romaji": "Hikui",
+      "meaning": "Low"
     },
-    "cycle_day": 72,
+    "cycle_day": 73,
     "cycle_total": 93
   },
-  "updated_at": "2026-12-17T03:43:17.060511+05:00"
+  "updated_at": "2026-12-18T00:52:53.702431+05:00"
 }
