@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 18, 2026 (`2026-12-18`) |
-| **Japanese Date** | 2026年12月18日 |
-| **Reiwa Era** | 令和8年12月18日 (令和八年 十二月十八日) |
-| **Weekday** | 金曜日（きんようび · Friday） |
+| **Gregorian Date** | December 19, 2026 (`2026-12-19`) |
+| **Japanese Date** | 2026年12月19日 |
+| **Reiwa Era** | 令和8年12月19日 (令和八年 十二月十九日) |
+| **Weekday** | 土曜日（どようび · Saturday） |
 | **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
@@ -46,27 +46,26 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 低 — Low
+### 鳥 — Bird
 
-- **JLPT Level:** `N5` (Cycle Day 73 of 93)
-- **Reading:** `ひくい (Hikui)`
-- **Hiragana:** `ひくい`
-- **Katakana:** `ヒクイ`
-- **Romaji:** *Hikui*
+- **JLPT Level:** `N5` (Cycle Day 74 of 93)
+- **Reading:** `とり (Tori)`
+- **Hiragana:** `とり`
+- **Katakana:** `トリ`
+- **Romaji:** *Tori*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **低い** (`ひくい` / *Hikui*): Low
-- **低下** (`ていか` / *Teika*): Decline
-- **低おん** (`ていおん` / *Teion*): Low temperature
+- **鳥** (`とり` / *Tori*): Bird
+- **はく鳥** (`はくちょう` / *Hakuchou*): Swan
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `34`
-- **Unique Kanji Studied:** `34`
+- **Total Days Recorded:** `35`
+- **Unique Kanji Studied:** `35`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-18 00:52:54 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-19 00:56:40 PKT`)
 
 ---
 
