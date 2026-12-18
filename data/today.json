@@ -1,58 +1,51 @@
 {
-  "date": "2026-12-18",
-  "gregorian": "December 18, 2026",
-  "japanese_date": "2026年12月18日",
-  "weekday": "金曜日",
-  "weekday_reading": "きんようび",
-  "weekday_en": "Friday",
-  "era_date": "令和8年12月18日",
-  "era_traditional": "令和八年 十二月十八日",
+  "date": "2026-12-19",
+  "gregorian": "December 19, 2026",
+  "japanese_date": "2026年12月19日",
+  "weekday": "土曜日",
+  "weekday_reading": "どようび",
+  "weekday_en": "Saturday",
+  "era_date": "令和8年12月19日",
+  "era_traditional": "令和八年 十二月十九日",
   "wafuu_month": {
     "kanji": "師走",
     "romaji": "Shiwasu",
     "meaning": "Month of Busy Masters"
   },
   "selected_kanji": {
-    "id": 78,
-    "kanji": "低",
-    "reading_raw": "ひくい (Hikui)",
-    "hiragana": "ひくい",
-    "katakana": "ヒクイ",
-    "romaji": "Hikui",
-    "meaning": "Low",
+    "id": 70,
+    "kanji": "鳥",
+    "reading_raw": "とり (Tori)",
+    "hiragana": "とり",
+    "katakana": "トリ",
+    "romaji": "Tori",
+    "meaning": "Bird",
     "jlpt": "N5",
     "examples": [
       {
-        "kanji_form": "低い",
-        "reading": "ひくい",
-        "katakana": "ヒクイ",
-        "romaji": "Hikui",
-        "meaning": "Low"
+        "kanji_form": "鳥",
+        "reading": "とり",
+        "katakana": "トリ",
+        "romaji": "Tori",
+        "meaning": "Bird"
       },
       {
-        "kanji_form": "低下",
-        "reading": "ていか",
-        "katakana": "テイカ",
-        "romaji": "Teika",
-        "meaning": "Decline"
-      },
-      {
-        "kanji_form": "低おん",
-        "reading": "ていおん",
-        "katakana": "テイオン",
-        "romaji": "Teion",
-        "meaning": "Low temperature"
+        "kanji_form": "はく鳥",
+        "reading": "はくちょう",
+        "katakana": "ハクチョウ",
+        "romaji": "Hakuchou",
+        "meaning": "Swan"
       }
     ],
     "featured_word": {
-      "kanji_form": "低い",
-      "reading": "ひくい",
-      "katakana": "ヒクイ",
-      "romaji": "Hikui",
-      "meaning": "Low"
+      "kanji_form": "鳥",
+      "reading": "とり",
+      "katakana": "トリ",
+      "romaji": "Tori",
+      "meaning": "Bird"
     },
-    "cycle_day": 73,
+    "cycle_day": 74,
     "cycle_total": 93
   },
-  "updated_at": "2026-12-18T00:52:53.702431+05:00"
+  "updated_at": "2026-12-19T00:56:39.596555+05:00"
 }
