@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 19, 2026 (`2026-12-19`) |
-| **Japanese Date** | 2026年12月19日 |
-| **Reiwa Era** | 令和8年12月19日 (令和八年 十二月十九日) |
-| **Weekday** | 土曜日（どようび · Saturday） |
+| **Gregorian Date** | December 20, 2026 (`2026-12-20`) |
+| **Japanese Date** | 2026年12月20日 |
+| **Reiwa Era** | 令和8年12月20日 (令和八年 十二月二十日) |
+| **Weekday** | 日曜日（にちようび · Sunday） |
 | **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
@@ -46,26 +46,25 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 鳥 — Bird
+### 畑 — Cultivated field
 
-- **JLPT Level:** `N5` (Cycle Day 74 of 93)
-- **Reading:** `とり (Tori)`
-- **Hiragana:** `とり`
-- **Katakana:** `トリ`
-- **Romaji:** *Tori*
+- **JLPT Level:** `N5` (Cycle Day 75 of 93)
+- **Reading:** `はたけ (Hatake)`
+- **Hiragana:** `はたけ`
+- **Katakana:** `ハタケ`
+- **Romaji:** *Hatake*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **鳥** (`とり` / *Tori*): Bird
-- **はく鳥** (`はくちょう` / *Hakuchou*): Swan
+- **畑** (`はたけ` / *Hatake*): Cultivated field
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `35`
-- **Unique Kanji Studied:** `35`
+- **Total Days Recorded:** `36`
+- **Unique Kanji Studied:** `36`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-19 00:56:40 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-20 00:13:48 PKT`)
 
 ---
 
