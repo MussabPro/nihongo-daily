@@ -1,51 +1,44 @@
 {
-  "date": "2026-12-19",
-  "gregorian": "December 19, 2026",
-  "japanese_date": "2026年12月19日",
-  "weekday": "土曜日",
-  "weekday_reading": "どようび",
-  "weekday_en": "Saturday",
-  "era_date": "令和8年12月19日",
-  "era_traditional": "令和八年 十二月十九日",
+  "date": "2026-12-20",
+  "gregorian": "December 20, 2026",
+  "japanese_date": "2026年12月20日",
+  "weekday": "日曜日",
+  "weekday_reading": "にちようび",
+  "weekday_en": "Sunday",
+  "era_date": "令和8年12月20日",
+  "era_traditional": "令和八年 十二月二十日",
   "wafuu_month": {
     "kanji": "師走",
     "romaji": "Shiwasu",
     "meaning": "Month of Busy Masters"
   },
   "selected_kanji": {
-    "id": 70,
-    "kanji": "鳥",
-    "reading_raw": "とり (Tori)",
-    "hiragana": "とり",
-    "katakana": "トリ",
-    "romaji": "Tori",
-    "meaning": "Bird",
+    "id": 50,
+    "kanji": "畑",
+    "reading_raw": "はたけ (Hatake)",
+    "hiragana": "はたけ",
+    "katakana": "ハタケ",
+    "romaji": "Hatake",
+    "meaning": "Cultivated field",
     "jlpt": "N5",
     "examples": [
       {
-        "kanji_form": "鳥",
-        "reading": "とり",
-        "katakana": "トリ",
-        "romaji": "Tori",
-        "meaning": "Bird"
-      },
-      {
-        "kanji_form": "はく鳥",
-        "reading": "はくちょう",
-        "katakana": "ハクチョウ",
-        "romaji": "Hakuchou",
-        "meaning": "Swan"
+        "kanji_form": "畑",
+        "reading": "はたけ",
+        "katakana": "ハタケ",
+        "romaji": "Hatake",
+        "meaning": "Cultivated field"
       }
     ],
     "featured_word": {
-      "kanji_form": "鳥",
-      "reading": "とり",
-      "katakana": "トリ",
-      "romaji": "Tori",
-      "meaning": "Bird"
+      "kanji_form": "畑",
+      "reading": "はたけ",
+      "katakana": "ハタケ",
+      "romaji": "Hatake",
+      "meaning": "Cultivated field"
     },
-    "cycle_day": 74,
+    "cycle_day": 75,
     "cycle_total": 93
   },
-  "updated_at": "2026-12-19T00:56:39.596555+05:00"
+  "updated_at": "2026-12-20T00:13:47.674744+05:00"
 }
