@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 21, 2026 (`2026-12-21`) |
-| **Japanese Date** | 2026年12月21日 |
-| **Reiwa Era** | 令和8年12月21日 (令和八年 十二月二十一日) |
-| **Weekday** | 月曜日（げつようび · Monday） |
+| **Gregorian Date** | December 22, 2026 (`2026-12-22`) |
+| **Japanese Date** | 2026年12月22日 |
+| **Reiwa Era** | 令和8年12月22日 (令和八年 十二月二十二日) |
+| **Weekday** | 火曜日（かようび · Tuesday） |
 | **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
@@ -46,26 +46,26 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 一 — One
+### 飲 — Drink
 
-- **JLPT Level:** `N5` (Cycle Day 76 of 93)
-- **Reading:** `いち (Ichi)`
-- **Hiragana:** `いち`
-- **Katakana:** `イチ`
-- **Romaji:** *Ichi*
+- **JLPT Level:** `N5` (Cycle Day 77 of 93)
+- **Reading:** `のむ (Nomu)`
+- **Hiragana:** `のむ`
+- **Katakana:** `ノム`
+- **Romaji:** *Nomu*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **一人** (`ひとり` / *Hitori*): One person
-- **一つ** (`ひとつ` / *Hitotsu*): One item
+- **飲む** (`のむ` / *Nomu*): To drink
+- **飲りょう** (`いんりょう` / *Inryou*): Beverage / Drink
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `37`
-- **Unique Kanji Studied:** `37`
+- **Total Days Recorded:** `38`
+- **Unique Kanji Studied:** `38`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-21 00:27:26 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-22 03:42:09 PKT`)
 
 ---
 
