@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-21",
-  "gregorian": "December 21, 2026",
-  "japanese_date": "2026年12月21日",
-  "weekday": "月曜日",
-  "weekday_reading": "げつようび",
-  "weekday_en": "Monday",
-  "era_date": "令和8年12月21日",
-  "era_traditional": "令和八年 十二月二十一日",
+  "date": "2026-12-22",
+  "gregorian": "December 22, 2026",
+  "japanese_date": "2026年12月22日",
+  "weekday": "火曜日",
+  "weekday_reading": "かようび",
+  "weekday_en": "Tuesday",
+  "era_date": "令和8年12月22日",
+  "era_traditional": "令和八年 十二月二十二日",
   "wafuu_month": {
     "kanji": "師走",
     "romaji": "Shiwasu",
     "meaning": "Month of Busy Masters"
   },
   "selected_kanji": {
-    "id": 21,
-    "kanji": "一",
-    "reading_raw": "いち (Ichi)",
-    "hiragana": "いち",
-    "katakana": "イチ",
-    "romaji": "Ichi",
-    "meaning": "One",
+    "id": 86,
+    "kanji": "飲",
+    "reading_raw": "のむ (Nomu)",
+    "hiragana": "のむ",
+    "katakana": "ノム",
+    "romaji": "Nomu",
+    "meaning": "Drink",
     "jlpt": "N5",
     "examples": [
       {
-        "kanji_form": "一人",
-        "reading": "ひとり",
-        "katakana": "ヒトリ",
-        "romaji": "Hitori",
-        "meaning": "One person"
+        "kanji_form": "飲む",
+        "reading": "のむ",
+        "katakana": "ノム",
+        "romaji": "Nomu",
+        "meaning": "To drink"
       },
       {
-        "kanji_form": "一つ",
-        "reading": "ひとつ",
-        "katakana": "ヒトツ",
-        "romaji": "Hitotsu",
-        "meaning": "One item"
+        "kanji_form": "飲りょう",
+        "reading": "いんりょう",
+        "katakana": "インリョウ",
+        "romaji": "Inryou",
+        "meaning": "Beverage / Drink"
       }
     ],
     "featured_word": {
-      "kanji_form": "一人",
-      "reading": "ひとり",
-      "katakana": "ヒトリ",
-      "romaji": "Hitori",
-      "meaning": "One person"
+      "kanji_form": "飲む",
+      "reading": "のむ",
+      "katakana": "ノム",
+      "romaji": "Nomu",
+      "meaning": "To drink"
     },
-    "cycle_day": 76,
+    "cycle_day": 77,
     "cycle_total": 93
   },
-  "updated_at": "2026-12-21T00:27:25.298577+05:00"
+  "updated_at": "2026-12-22T03:42:08.382286+05:00"
 }
