@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 22, 2026 (`2026-12-22`) |
-| **Japanese Date** | 2026年12月22日 |
-| **Reiwa Era** | 令和8年12月22日 (令和八年 十二月二十二日) |
-| **Weekday** | 火曜日（かようび · Tuesday） |
+| **Gregorian Date** | December 23, 2026 (`2026-12-23`) |
+| **Japanese Date** | 2026年12月23日 |
+| **Reiwa Era** | 令和8年12月23日 (令和八年 十二月二十三日) |
+| **Weekday** | 水曜日（すいようび · Wednesday） |
 | **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
@@ -46,26 +46,26 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 飲 — Drink
+### 多 — Many
 
-- **JLPT Level:** `N5` (Cycle Day 77 of 93)
-- **Reading:** `のむ (Nomu)`
-- **Hiragana:** `のむ`
-- **Katakana:** `ノム`
-- **Romaji:** *Nomu*
+- **JLPT Level:** `N5` (Cycle Day 78 of 93)
+- **Reading:** `おおい (Ooi)`
+- **Hiragana:** `おおい`
+- **Katakana:** `オオイ`
+- **Romaji:** *Ooi*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **飲む** (`のむ` / *Nomu*): To drink
-- **飲りょう** (`いんりょう` / *Inryou*): Beverage / Drink
+- **多い** (`おおい` / *Ooi*): Many
+- **多少** (`たしょう` / *Tashou*): More or less / A little
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `38`
-- **Unique Kanji Studied:** `38`
+- **Total Days Recorded:** `39`
+- **Unique Kanji Studied:** `39`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-22 03:42:09 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-23 01:57:28 PKT`)
 
 ---
 
