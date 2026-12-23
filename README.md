@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 23, 2026 (`2026-12-23`) |
-| **Japanese Date** | 2026年12月23日 |
-| **Reiwa Era** | 令和8年12月23日 (令和八年 十二月二十三日) |
-| **Weekday** | 水曜日（すいようび · Wednesday） |
+| **Gregorian Date** | December 24, 2026 (`2026-12-24`) |
+| **Japanese Date** | 2026年12月24日 |
+| **Reiwa Era** | 令和8年12月24日 (令和八年 十二月二十四日) |
+| **Weekday** | 木曜日（もくようび · Thursday） |
 | **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
@@ -46,26 +46,26 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 多 — Many
+### 古 — Old
 
-- **JLPT Level:** `N5` (Cycle Day 78 of 93)
-- **Reading:** `おおい (Ooi)`
-- **Hiragana:** `おおい`
-- **Katakana:** `オオイ`
-- **Romaji:** *Ooi*
+- **JLPT Level:** `N5` (Cycle Day 79 of 93)
+- **Reading:** `ふるい (Furui)`
+- **Hiragana:** `ふるい`
+- **Katakana:** `フルイ`
+- **Romaji:** *Furui*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **多い** (`おおい` / *Ooi*): Many
-- **多少** (`たしょう` / *Tashou*): More or less / A little
+- **古い** (`ふるい` / *Furui*): Old
+- **中古** (`ちゅうこ` / *Chuuko*): Used / Second-hand
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `39`
-- **Unique Kanji Studied:** `39`
+- **Total Days Recorded:** `40`
+- **Unique Kanji Studied:** `40`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-23 01:57:28 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-24 01:51:08 PKT`)
 
 ---
 
