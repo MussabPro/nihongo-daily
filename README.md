@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 24, 2026 (`2026-12-24`) |
-| **Japanese Date** | 2026年12月24日 |
-| **Reiwa Era** | 令和8年12月24日 (令和八年 十二月二十四日) |
-| **Weekday** | 木曜日（もくようび · Thursday） |
+| **Gregorian Date** | December 25, 2026 (`2026-12-25`) |
+| **Japanese Date** | 2026年12月25日 |
+| **Reiwa Era** | 令和8年12月25日 (令和八年 十二月二十五日) |
+| **Weekday** | 金曜日（きんようび · Friday） |
 | **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
@@ -46,26 +46,26 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 古 — Old
+### 門 — Gate
 
-- **JLPT Level:** `N5` (Cycle Day 79 of 93)
-- **Reading:** `ふるい (Furui)`
-- **Hiragana:** `ふるい`
-- **Katakana:** `フルイ`
-- **Romaji:** *Furui*
+- **JLPT Level:** `N5` (Cycle Day 80 of 93)
+- **Reading:** `もん (Mon)`
+- **Hiragana:** `もん`
+- **Katakana:** `モン`
+- **Romaji:** *Mon*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **古い** (`ふるい` / *Furui*): Old
-- **中古** (`ちゅうこ` / *Chuuko*): Used / Second-hand
+- **門** (`もん` / *Mon*): Gate
+- **せん門** (`せんもん` / *Senmon*): Specialty / Major
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `40`
-- **Unique Kanji Studied:** `40`
+- **Total Days Recorded:** `41`
+- **Unique Kanji Studied:** `41`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-24 01:51:08 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-25 01:47:12 PKT`)
 
 ---
 
