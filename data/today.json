@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-25",
-  "gregorian": "December 25, 2026",
-  "japanese_date": "2026年12月25日",
-  "weekday": "金曜日",
-  "weekday_reading": "きんようび",
-  "weekday_en": "Friday",
-  "era_date": "令和8年12月25日",
-  "era_traditional": "令和八年 十二月二十五日",
+  "date": "2026-12-26",
+  "gregorian": "December 26, 2026",
+  "japanese_date": "2026年12月26日",
+  "weekday": "土曜日",
+  "weekday_reading": "どようび",
+  "weekday_en": "Saturday",
+  "era_date": "令和8年12月26日",
+  "era_traditional": "令和八年 十二月二十六日",
   "wafuu_month": {
     "kanji": "師走",
     "romaji": "Shiwasu",
     "meaning": "Month of Busy Masters"
   },
   "selected_kanji": {
-    "id": 10,
-    "kanji": "門",
-    "reading_raw": "もん (Mon)",
-    "hiragana": "もん",
-    "katakana": "モン",
-    "romaji": "Mon",
-    "meaning": "Gate",
+    "id": 17,
+    "kanji": "学",
+    "reading_raw": "がく (Gaku)",
+    "hiragana": "がく",
+    "katakana": "ガク",
+    "romaji": "Gaku",
+    "meaning": "Study / Learn",
     "jlpt": "N5",
     "examples": [
       {
-        "kanji_form": "門",
-        "reading": "もん",
-        "katakana": "モン",
-        "romaji": "Mon",
-        "meaning": "Gate"
+        "kanji_form": "学せい",
+        "reading": "がくせい",
+        "katakana": "ガクセイ",
+        "romaji": "Gakusei",
+        "meaning": "Student"
       },
       {
-        "kanji_form": "せん門",
-        "reading": "せんもん",
-        "katakana": "センモン",
-        "romaji": "Senmon",
-        "meaning": "Specialty / Major"
+        "kanji_form": "大学",
+        "reading": "だいがく",
+        "katakana": "ダイガク",
+        "romaji": "Daigaku",
+        "meaning": "University"
       }
     ],
     "featured_word": {
-      "kanji_form": "門",
-      "reading": "もん",
-      "katakana": "モン",
-      "romaji": "Mon",
-      "meaning": "Gate"
+      "kanji_form": "学せい",
+      "reading": "がくせい",
+      "katakana": "ガクセイ",
+      "romaji": "Gakusei",
+      "meaning": "Student"
     },
-    "cycle_day": 80,
+    "cycle_day": 81,
     "cycle_total": 93
   },
-  "updated_at": "2026-12-25T01:47:11.465457+05:00"
+  "updated_at": "2026-12-26T01:44:59.987444+05:00"
 }
