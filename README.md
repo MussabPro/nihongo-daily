@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 25, 2026 (`2026-12-25`) |
-| **Japanese Date** | 2026年12月25日 |
-| **Reiwa Era** | 令和8年12月25日 (令和八年 十二月二十五日) |
-| **Weekday** | 金曜日（きんようび · Friday） |
+| **Gregorian Date** | December 26, 2026 (`2026-12-26`) |
+| **Japanese Date** | 2026年12月26日 |
+| **Reiwa Era** | 令和8年12月26日 (令和八年 十二月二十六日) |
+| **Weekday** | 土曜日（どようび · Saturday） |
 | **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
@@ -46,26 +46,26 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 門 — Gate
+### 学 — Study / Learn
 
-- **JLPT Level:** `N5` (Cycle Day 80 of 93)
-- **Reading:** `もん (Mon)`
-- **Hiragana:** `もん`
-- **Katakana:** `モン`
-- **Romaji:** *Mon*
+- **JLPT Level:** `N5` (Cycle Day 81 of 93)
+- **Reading:** `がく (Gaku)`
+- **Hiragana:** `がく`
+- **Katakana:** `ガク`
+- **Romaji:** *Gaku*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **門** (`もん` / *Mon*): Gate
-- **せん門** (`せんもん` / *Senmon*): Specialty / Major
+- **学せい** (`がくせい` / *Gakusei*): Student
+- **大学** (`だいがく` / *Daigaku*): University
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `41`
-- **Unique Kanji Studied:** `41`
+- **Total Days Recorded:** `42`
+- **Unique Kanji Studied:** `42`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-25 01:47:12 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-26 01:45:00 PKT`)
 
 ---
 
