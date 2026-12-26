@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 26, 2026 (`2026-12-26`) |
-| **Japanese Date** | 2026年12月26日 |
-| **Reiwa Era** | 令和8年12月26日 (令和八年 十二月二十六日) |
-| **Weekday** | 土曜日（どようび · Saturday） |
+| **Gregorian Date** | December 27, 2026 (`2026-12-27`) |
+| **Japanese Date** | 2026年12月27日 |
+| **Reiwa Era** | 令和8年12月27日 (令和八年 十二月二十七日) |
+| **Weekday** | 日曜日（にちようび · Sunday） |
 | **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
@@ -46,26 +46,26 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 学 — Study / Learn
+### 暗 — Dark
 
-- **JLPT Level:** `N5` (Cycle Day 81 of 93)
-- **Reading:** `がく (Gaku)`
-- **Hiragana:** `がく`
-- **Katakana:** `ガク`
-- **Romaji:** *Gaku*
+- **JLPT Level:** `N5` (Cycle Day 82 of 93)
+- **Reading:** `くらい (Kurai)`
+- **Hiragana:** `くらい`
+- **Katakana:** `クライ`
+- **Romaji:** *Kurai*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **学せい** (`がくせい` / *Gakusei*): Student
-- **大学** (`だいがく` / *Daigaku*): University
+- **暗い** (`くらい` / *Kurai*): Dark
+- **暗しつ** (`あんしつ` / *Anshitsu*): Darkroom
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `42`
-- **Unique Kanji Studied:** `42`
+- **Total Days Recorded:** `43`
+- **Unique Kanji Studied:** `43`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-26 01:45:00 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-27 00:33:04 PKT`)
 
 ---
 
