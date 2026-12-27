@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 27, 2026 (`2026-12-27`) |
-| **Japanese Date** | 2026年12月27日 |
-| **Reiwa Era** | 令和8年12月27日 (令和八年 十二月二十七日) |
-| **Weekday** | 日曜日（にちようび · Sunday） |
+| **Gregorian Date** | December 28, 2026 (`2026-12-28`) |
+| **Japanese Date** | 2026年12月28日 |
+| **Reiwa Era** | 令和8年12月28日 (令和八年 十二月二十八日) |
+| **Weekday** | 月曜日（げつようび · Monday） |
 | **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
@@ -46,26 +46,25 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 暗 — Dark
+### 糸 — Thread
 
-- **JLPT Level:** `N5` (Cycle Day 82 of 93)
-- **Reading:** `くらい (Kurai)`
-- **Hiragana:** `くらい`
-- **Katakana:** `クライ`
-- **Romaji:** *Kurai*
+- **JLPT Level:** `N5` (Cycle Day 83 of 93)
+- **Reading:** `いと (Ito)`
+- **Hiragana:** `いと`
+- **Katakana:** `イト`
+- **Romaji:** *Ito*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **暗い** (`くらい` / *Kurai*): Dark
-- **暗しつ** (`あんしつ` / *Anshitsu*): Darkroom
+- **糸** (`いと` / *Ito*): Thread
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `43`
-- **Unique Kanji Studied:** `43`
+- **Total Days Recorded:** `44`
+- **Unique Kanji Studied:** `44`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-27 00:33:04 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-28 00:56:25 PKT`)
 
 ---
 
