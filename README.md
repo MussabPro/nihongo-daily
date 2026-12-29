@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 28, 2026 (`2026-12-28`) |
-| **Japanese Date** | 2026年12月28日 |
-| **Reiwa Era** | 令和8年12月28日 (令和八年 十二月二十八日) |
-| **Weekday** | 月曜日（げつようび · Monday） |
+| **Gregorian Date** | December 29, 2026 (`2026-12-29`) |
+| **Japanese Date** | 2026年12月29日 |
+| **Reiwa Era** | 令和8年12月29日 (令和八年 十二月二十九日) |
+| **Weekday** | 火曜日（かようび · Tuesday） |
 | **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
@@ -46,25 +46,27 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 糸 — Thread
+### 馬 — Horse
 
-- **JLPT Level:** `N5` (Cycle Day 83 of 93)
-- **Reading:** `いと (Ito)`
-- **Hiragana:** `いと`
-- **Katakana:** `イト`
-- **Romaji:** *Ito*
+- **JLPT Level:** `N5` (Cycle Day 84 of 93)
+- **Reading:** `うま (Uma)`
+- **Hiragana:** `うま`
+- **Katakana:** `ウマ`
+- **Romaji:** *Uma*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **糸** (`いと` / *Ito*): Thread
+- **馬** (`うま` / *Uma*): Horse
+- **じょう馬** (`じょうば` / *Jouba*): Horseback riding
+- **馬力** (`ばりき` / *Bariki*): Horsepower
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `44`
-- **Unique Kanji Studied:** `44`
+- **Total Days Recorded:** `45`
+- **Unique Kanji Studied:** `45`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-28 00:56:25 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-29 05:15:56 PKT`)
 
 ---
 
