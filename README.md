@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 29, 2026 (`2026-12-29`) |
-| **Japanese Date** | 2026年12月29日 |
-| **Reiwa Era** | 令和8年12月29日 (令和八年 十二月二十九日) |
-| **Weekday** | 火曜日（かようび · Tuesday） |
+| **Gregorian Date** | December 30, 2026 (`2026-12-30`) |
+| **Japanese Date** | 2026年12月30日 |
+| **Reiwa Era** | 令和8年12月30日 (令和八年 十二月三十日) |
+| **Weekday** | 水曜日（すいようび · Wednesday） |
 | **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
@@ -46,27 +46,27 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 馬 — Horse
+### 米 — Rice
 
-- **JLPT Level:** `N5` (Cycle Day 84 of 93)
-- **Reading:** `うま (Uma)`
-- **Hiragana:** `うま`
-- **Katakana:** `ウマ`
-- **Romaji:** *Uma*
+- **JLPT Level:** `N5` (Cycle Day 85 of 93)
+- **Reading:** `こめ (Kome)`
+- **Hiragana:** `こめ`
+- **Katakana:** `コメ`
+- **Romaji:** *Kome*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **馬** (`うま` / *Uma*): Horse
-- **じょう馬** (`じょうば` / *Jouba*): Horseback riding
-- **馬力** (`ばりき` / *Bariki*): Horsepower
+- **米** (`こめ` / *Kome*): Rice
+- **ほく米** (`ほくべい` / *Hokubei*): North America
+- **米こく** (`べいこく` / *Beikoku*): USA
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `45`
-- **Unique Kanji Studied:** `45`
+- **Total Days Recorded:** `46`
+- **Unique Kanji Studied:** `46`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-29 05:15:56 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-30 02:53:23 PKT`)
 
 ---
 
