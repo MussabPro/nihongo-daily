@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 30, 2026 (`2026-12-30`) |
-| **Japanese Date** | 2026年12月30日 |
-| **Reiwa Era** | 令和8年12月30日 (令和八年 十二月三十日) |
-| **Weekday** | 水曜日（すいようび · Wednesday） |
+| **Gregorian Date** | December 31, 2026 (`2026-12-31`) |
+| **Japanese Date** | 2026年12月31日 |
+| **Reiwa Era** | 令和8年12月31日 (令和八年 十二月三十一日) |
+| **Weekday** | 木曜日（もくようび · Thursday） |
 | **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
 
 ---
@@ -46,27 +46,25 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 米 — Rice
+### 川 — River
 
-- **JLPT Level:** `N5` (Cycle Day 85 of 93)
-- **Reading:** `こめ (Kome)`
-- **Hiragana:** `こめ`
-- **Katakana:** `コメ`
-- **Romaji:** *Kome*
+- **JLPT Level:** `N5` (Cycle Day 86 of 93)
+- **Reading:** `かわ (Kawa)`
+- **Hiragana:** `かわ`
+- **Katakana:** `カワ`
+- **Romaji:** *Kawa*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **米** (`こめ` / *Kome*): Rice
-- **ほく米** (`ほくべい` / *Hokubei*): North America
-- **米こく** (`べいこく` / *Beikoku*): USA
+- **川** (`かわ` / *Kawa*): River
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `46`
-- **Unique Kanji Studied:** `46`
+- **Total Days Recorded:** `47`
+- **Unique Kanji Studied:** `47`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-30 02:53:23 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-31 02:33:49 PKT`)
 
 ---
 
