@@ -32,11 +32,11 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | December 31, 2026 (`2026-12-31`) |
-| **Japanese Date** | 2026年12月31日 |
-| **Reiwa Era** | 令和8年12月31日 (令和八年 十二月三十一日) |
-| **Weekday** | 木曜日（もくようび · Thursday） |
-| **Traditional Month** | 師走（Shiwasu — Month of Busy Masters） |
+| **Gregorian Date** | January 01, 2027 (`2027-01-01`) |
+| **Japanese Date** | 2027年1月1日 |
+| **Reiwa Era** | 令和9年1月1日 (令和九年 一月一日) |
+| **Weekday** | 金曜日（きんようび · Friday） |
+| **Traditional Month** | 睦月（Mutsuki — Month of Harmony） |
 
 ---
 
@@ -46,25 +46,26 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 川 — River
+### 林 — Woods
 
-- **JLPT Level:** `N5` (Cycle Day 86 of 93)
-- **Reading:** `かわ (Kawa)`
-- **Hiragana:** `かわ`
-- **Katakana:** `カワ`
-- **Romaji:** *Kawa*
+- **JLPT Level:** `N5` (Cycle Day 87 of 93)
+- **Reading:** `はやし (Hayashi)`
+- **Hiragana:** `はやし`
+- **Katakana:** `ハヤシ`
+- **Romaji:** *Hayashi*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **川** (`かわ` / *Kawa*): River
+- **林** (`はやし` / *Hayashi*): Woods
+- **しん林** (`しんりん` / *Shinrin*): Forest
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `47`
-- **Unique Kanji Studied:** `47`
+- **Total Days Recorded:** `48`
+- **Unique Kanji Studied:** `48`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2026-12-31 02:33:49 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2027-01-01 02:29:28 PKT`)
 
 ---
 
