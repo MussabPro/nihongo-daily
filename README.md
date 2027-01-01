@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | January 01, 2027 (`2027-01-01`) |
-| **Japanese Date** | 2027年1月1日 |
-| **Reiwa Era** | 令和9年1月1日 (令和九年 一月一日) |
-| **Weekday** | 金曜日（きんようび · Friday） |
+| **Gregorian Date** | January 02, 2027 (`2027-01-02`) |
+| **Japanese Date** | 2027年1月2日 |
+| **Reiwa Era** | 令和9年1月2日 (令和九年 一月二日) |
+| **Weekday** | 土曜日（どようび · Saturday） |
 | **Traditional Month** | 睦月（Mutsuki — Month of Harmony） |
 
 ---
@@ -46,26 +46,26 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 林 — Woods
+### 貝 — Shell
 
-- **JLPT Level:** `N5` (Cycle Day 87 of 93)
-- **Reading:** `はやし (Hayashi)`
-- **Hiragana:** `はやし`
-- **Katakana:** `ハヤシ`
-- **Romaji:** *Hayashi*
+- **JLPT Level:** `N5` (Cycle Day 88 of 93)
+- **Reading:** `かい (Kai)`
+- **Hiragana:** `かい`
+- **Katakana:** `カイ`
+- **Romaji:** *Kai*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **林** (`はやし` / *Hayashi*): Woods
-- **しん林** (`しんりん` / *Shinrin*): Forest
+- **貝** (`かい` / *Kai*): Shell
+- **貝がら** (`かいがら` / *Kaigara*): Shellfish shell
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `48`
-- **Unique Kanji Studied:** `48`
+- **Total Days Recorded:** `49`
+- **Unique Kanji Studied:** `49`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2027-01-01 02:29:28 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2027-01-02 02:46:29 PKT`)
 
 ---
 
