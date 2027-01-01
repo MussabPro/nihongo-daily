@@ -1,51 +1,51 @@
 {
-  "date": "2027-01-01",
-  "gregorian": "January 01, 2027",
-  "japanese_date": "2027年1月1日",
-  "weekday": "金曜日",
-  "weekday_reading": "きんようび",
-  "weekday_en": "Friday",
-  "era_date": "令和9年1月1日",
-  "era_traditional": "令和九年 一月一日",
+  "date": "2027-01-02",
+  "gregorian": "January 02, 2027",
+  "japanese_date": "2027年1月2日",
+  "weekday": "土曜日",
+  "weekday_reading": "どようび",
+  "weekday_en": "Saturday",
+  "era_date": "令和9年1月2日",
+  "era_traditional": "令和九年 一月二日",
   "wafuu_month": {
     "kanji": "睦月",
     "romaji": "Mutsuki",
     "meaning": "Month of Harmony"
   },
   "selected_kanji": {
-    "id": 47,
-    "kanji": "林",
-    "reading_raw": "はやし (Hayashi)",
-    "hiragana": "はやし",
-    "katakana": "ハヤシ",
-    "romaji": "Hayashi",
-    "meaning": "Woods",
+    "id": 59,
+    "kanji": "貝",
+    "reading_raw": "かい (Kai)",
+    "hiragana": "かい",
+    "katakana": "カイ",
+    "romaji": "Kai",
+    "meaning": "Shell",
     "jlpt": "N5",
     "examples": [
       {
-        "kanji_form": "林",
-        "reading": "はやし",
-        "katakana": "ハヤシ",
-        "romaji": "Hayashi",
-        "meaning": "Woods"
+        "kanji_form": "貝",
+        "reading": "かい",
+        "katakana": "カイ",
+        "romaji": "Kai",
+        "meaning": "Shell"
       },
       {
-        "kanji_form": "しん林",
-        "reading": "しんりん",
-        "katakana": "シンリン",
-        "romaji": "Shinrin",
-        "meaning": "Forest"
+        "kanji_form": "貝がら",
+        "reading": "かいがら",
+        "katakana": "カイガラ",
+        "romaji": "Kaigara",
+        "meaning": "Shellfish shell"
       }
     ],
     "featured_word": {
-      "kanji_form": "林",
-      "reading": "はやし",
-      "katakana": "ハヤシ",
-      "romaji": "Hayashi",
-      "meaning": "Woods"
+      "kanji_form": "貝",
+      "reading": "かい",
+      "katakana": "カイ",
+      "romaji": "Kai",
+      "meaning": "Shell"
     },
-    "cycle_day": 87,
+    "cycle_day": 88,
     "cycle_total": 93
   },
-  "updated_at": "2027-01-01T02:29:27.355302+05:00"
+  "updated_at": "2027-01-02T02:46:28.229388+05:00"
 }
