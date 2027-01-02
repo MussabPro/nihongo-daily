@@ -32,10 +32,10 @@
 
 | Attribute | Details |
 | :--- | :--- |
-| **Gregorian Date** | January 02, 2027 (`2027-01-02`) |
-| **Japanese Date** | 2027年1月2日 |
-| **Reiwa Era** | 令和9年1月2日 (令和九年 一月二日) |
-| **Weekday** | 土曜日（どようび · Saturday） |
+| **Gregorian Date** | January 03, 2027 (`2027-01-03`) |
+| **Japanese Date** | 2027年1月3日 |
+| **Reiwa Era** | 令和9年1月3日 (令和九年 一月三日) |
+| **Weekday** | 日曜日（にちようび · Sunday） |
 | **Traditional Month** | 睦月（Mutsuki — Month of Harmony） |
 
 ---
@@ -46,26 +46,27 @@
   <img src="assets/daily-kanji.svg" alt="Today's Daily Kanji" width="680"/>
 </div>
 
-### 貝 — Shell
+### 少 — Few / Little
 
-- **JLPT Level:** `N5` (Cycle Day 88 of 93)
-- **Reading:** `かい (Kai)`
-- **Hiragana:** `かい`
-- **Katakana:** `カイ`
-- **Romaji:** *Kai*
+- **JLPT Level:** `N5` (Cycle Day 89 of 93)
+- **Reading:** `すくない (Sukunai)`
+- **Hiragana:** `すくない`
+- **Katakana:** `スクナイ`
+- **Romaji:** *Sukunai*
 
 #### 📖 Related Vocabulary &amp; Studied Forms
-- **貝** (`かい` / *Kai*): Shell
-- **貝がら** (`かいがら` / *Kaigara*): Shellfish shell
+- **少ない** (`すくない` / *Sukunai*): Few
+- **少し** (`すこし` / *Sukoshi*): A little
+- **少年** (`しょうねん` / *Shounen*): Young boy
 
 ---
 
 ## 📊 Learning Statistics
 
-- **Total Days Recorded:** `49`
-- **Unique Kanji Studied:** `49`
+- **Total Days Recorded:** `50`
+- **Unique Kanji Studied:** `50`
 - **Total Kanji Collection:** `93` (Foundation N5 Collection)
-- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2027-01-02 02:46:29 PKT`)
+- **Timezone Anchor:** `Asia/Karachi` (Last synchronized: `2027-01-03 01:12:30 PKT`)
 
 ---
 
